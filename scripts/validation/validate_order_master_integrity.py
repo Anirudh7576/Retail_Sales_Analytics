@@ -20,7 +20,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DEFAULT_ORDERS_FILE = (
     "data/generated/transactions/orders/"
-    "orders_20261118_120729_181778.csv"
+    "orders_20261121_110357_588520.csv"
 )
 
 MAX_ERROR_EXAMPLES = 10

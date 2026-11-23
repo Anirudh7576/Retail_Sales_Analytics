@@ -1,4 +1,3 @@
-
 import argparse
 import csv
 import json
@@ -36,7 +35,7 @@ DEFAULT_ORDERS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "orders"
-    / "orders_20261118_121559_771171.csv"
+    / "orders_20261123_164930_050077.csv"
 )
 
 PRODUCTS_FILE = (
@@ -149,7 +148,8 @@ def load_products(file_path: Path) -> dict:
 
     for product in products:
 
-        product_id = product.get("product_id")
+        product_id = str(
+            product.get("product_id","")).strip()
 
         if not product_id:
             raise ValueError("Product record has a blank product_id.")
@@ -355,12 +355,21 @@ def validate_order_items(
         )
 
     # Every order must have at least one item.
+    # Every order must have 1–5 distinct products.
     for order_id in valid_order_ids:
 
-        if order_item_counts.get(order_id, 0) < 1:
-            errors.append(
-                f"Order has no order items: {order_id}"
-            )
+            item_count = order_item_counts.get(order_id, 0)
+
+            if not (
+                MIN_PRODUCTS_PER_ORDER
+                <= item_count
+                <= MAX_PRODUCTS_PER_ORDER
+            ):
+                errors.append(
+                    f"Order {order_id} has {item_count} items. "
+                    f"Expected {MIN_PRODUCTS_PER_ORDER}–"
+                    f"{MAX_PRODUCTS_PER_ORDER}."
+                )
 
     if errors:
 
@@ -374,7 +383,6 @@ def validate_order_items(
         )
 
     print("Order item validation successful.")
-
 
 # ---------------------------------------------------------
 # SAVE CSV

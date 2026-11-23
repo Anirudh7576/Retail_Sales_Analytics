@@ -16,6 +16,8 @@ from scripts.common.transaction_config import (
     INVOICE_ID_PREFIX,
     SALES_ID_PREFIX,
     INVOICE_STATUSES,
+    MIN_DISCOUNT_PCT,
+    MAX_DISCOUNT_PCT,
     TRANSACTION_END_DATE,
     TRANSACTION_OUTPUT_DIR,
     TAX_CONFIG_FILE,
@@ -37,14 +39,14 @@ DEFAULT_ORDERS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "orders"
-    / "orders_20261118_121559_771171.csv"
+    / "orders_20261121_110357_588520.csv"
 )
 
 DEFAULT_ORDER_ITEMS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "order_items"
-    / "order_items_20261119_104252_195977.csv"
+    / "order_items_20261121_113526_555717.csv"
 )
 
 PRODUCTS_FILE = (
@@ -69,8 +71,6 @@ FULFILLMENT_MIN_PERCENT = 80
 MULTI_SHIPMENT_PROBABILITY = 0.35
 VOID_INVOICE_PROBABILITY = 0.01
 PAYMENT_CREDIT_DAYS = 30
-
-
 # ---------------------------------------------------------
 # COMMON HELPERS
 # ---------------------------------------------------------
@@ -447,9 +447,9 @@ def prepare_source_data(
                 f"Invalid requested unit price for {item_id}"
             )
 
-        if unit_price > products[product_id]["mrp"]:
+        if unit_price != products[product_id]["mrp"]:
             raise ValueError(
-                f"Requested unit price exceeds MRP for {item_id}"
+                f"Requested unit price must match product MRP for {item_id}"
             )
 
         discount_pct = Decimal(
@@ -458,8 +458,8 @@ def prepare_source_data(
 
         if (
             not discount_pct.is_finite()
-            or discount_pct < ZERO
-            or discount_pct > Decimal("100")
+            or discount_pct < Decimal(str(MIN_DISCOUNT_PCT))
+            or discount_pct > Decimal(str(MAX_DISCOUNT_PCT))
         ):
             raise ValueError(
                 f"Invalid discount percentage for {item_id}"
@@ -707,96 +707,150 @@ def generate_invoice_data(
             if not allocations:
                 continue
 
-            invoice_id = (
+            invoice_date = shipment_dates[shipment_number]
+
+            original_invoice_id = (
                 f"{INVOICE_ID_PREFIX}{invoice_number:09d}"
             )
 
-            invoice_date = shipment_dates[shipment_number]
-
-            invoice_status = (
+            original_status = (
                 "VOID"
                 if rng.random() < VOID_INVOICE_PROBABILITY
                 else "ISSUED"
             )
 
-            if invoice_status not in INVOICE_STATUSES:
+            if original_status not in INVOICE_STATUSES:
                 raise ValueError(
-                    f"Unsupported invoice status: {invoice_status}"
+                    f"Unsupported invoice status: {original_status}"
                 )
 
-            invoice_sales = []
+            # A VOID invoice is retained for audit. An ISSUED
+            # replacement carries the same shipment quantities
+            # and financial values.
+            if original_status == "VOID":
+                replacement_invoice_id = (
+                    f"{INVOICE_ID_PREFIX}{invoice_number + 1:09d}"
+                )
+                invoice_specs = [
+                    {
+                        "invoice_id": original_invoice_id,
+                        "invoice_status": "VOID",
+                        "replaces_invoice_id": "",
+                        "replaced_by_invoice_id": replacement_invoice_id,
+                    },
+                    {
+                        "invoice_id": replacement_invoice_id,
+                        "invoice_status": "ISSUED",
+                        "replaces_invoice_id": original_invoice_id,
+                        "replaced_by_invoice_id": "",
+                    },
+                ]
+                invoice_number += 2
+            else:
+                invoice_specs = [
+                    {
+                        "invoice_id": original_invoice_id,
+                        "invoice_status": "ISSUED",
+                        "replaces_invoice_id": "",
+                        "replaced_by_invoice_id": "",
+                    }
+                ]
+                invoice_number += 1
 
-            for item, quantity in allocations:
+            for invoice_spec in invoice_specs:
+                invoice_id = invoice_spec["invoice_id"]
+                invoice_status = invoice_spec["invoice_status"]
 
-                sales_line = create_sales_line(
-                    sales_number=sales_number,
-                    invoice_id=invoice_id,
-                    item=item,
-                    invoiced_quantity=quantity,
-                    invoice_date=invoice_date,
-                    products=products,
-                    tax_lookup=tax_lookup,
+                invoice_sales = []
+
+                for item, quantity in allocations:
+                    sales_line = create_sales_line(
+                        sales_number=sales_number,
+                        invoice_id=invoice_id,
+                        item=item,
+                        invoiced_quantity=quantity,
+                        invoice_date=invoice_date,
+                        products=products,
+                        tax_lookup=tax_lookup,
+                    )
+
+                    invoice_sales.append(sales_line)
+                    sales.append(sales_line)
+                    sales_number += 1
+
+                # Aggregate invoice header amounts from its sales lines.
+                subtotal = sum(
+                    (
+                        Decimal(row["gross_amount"])
+                        for row in invoice_sales
+                    ),
+                    ZERO,
                 )
 
-                invoice_sales.append(sales_line)
-                sales.append(sales_line)
+                discount = sum(
+                    (
+                        Decimal(row["discount_amount"])
+                        for row in invoice_sales
+                    ),
+                    ZERO,
+                )
 
-                sales_number += 1
+                taxable = sum(
+                    (
+                        Decimal(row["taxable_amount"])
+                        for row in invoice_sales
+                    ),
+                    ZERO,
+                )
 
-            # Aggregate invoice header amounts from its sales lines.
-            subtotal = sum(
-                (Decimal(row["gross_amount"]) for row in invoice_sales),
-                ZERO,
-            )
+                tax = sum(
+                    (
+                        Decimal(row["tax_amount"])
+                        for row in invoice_sales
+                    ),
+                    ZERO,
+                )
 
-            discount = sum(
-                (Decimal(row["discount_amount"]) for row in invoice_sales),
-                ZERO,
-            )
+                invoice_total = sum(
+                    (
+                        Decimal(row["line_total"])
+                        for row in invoice_sales
+                    ),
+                    ZERO,
+                )
 
-            taxable = sum(
-                (Decimal(row["taxable_amount"]) for row in invoice_sales),
-                ZERO,
-            )
+                created_at = datetime.combine(
+                    invoice_date,
+                    datetime.min.time(),
+                ).replace(
+                    hour=12,
+                    minute=0,
+                    second=0,
+                )
 
-            tax = sum(
-                (Decimal(row["tax_amount"]) for row in invoice_sales),
-                ZERO,
-            )
-
-            invoice_total = sum(
-                (Decimal(row["line_total"]) for row in invoice_sales),
-                ZERO,
-            )
-
-            created_at = datetime.combine(
-                invoice_date,
-                datetime.min.time(),
-            ).replace(
-                hour=12,
-                minute=0,
-                second=0,
-            )
-
-            invoices.append({
-                "invoice_id": invoice_id,
-                "order_id": order_id,
-                "invoice_date": invoice_date.isoformat(),
-                "payment_due_date": (
-                    invoice_date
-                    + timedelta(days=PAYMENT_CREDIT_DAYS)
-                ).isoformat(),
-                "invoice_status": invoice_status,
-                "currency_code": CURRENCY_CODE,
-                "subtotal_amount": format_money(subtotal),
-                "discount_amount": format_money(discount),
-                "taxable_amount": format_money(taxable),
-                "tax_amount": format_money(tax),
-                "invoice_total": format_money(invoice_total),
-                "created_at": created_at.isoformat(),
-            })
-
-            invoice_number += 1
+                invoices.append({
+                    "invoice_id": invoice_id,
+                    "order_id": order_id,
+                    "invoice_date": invoice_date.isoformat(),
+                    "payment_due_date": (
+                        invoice_date
+                        + timedelta(days=PAYMENT_CREDIT_DAYS)
+                    ).isoformat(),
+                    "invoice_status": invoice_status,
+                    "replaces_invoice_id": (
+                        invoice_spec["replaces_invoice_id"]
+                    ),
+                    "replaced_by_invoice_id": (
+                        invoice_spec["replaced_by_invoice_id"]
+                    ),
+                    "currency_code": CURRENCY_CODE,
+                    "subtotal_amount": format_money(subtotal),
+                    "discount_amount": format_money(discount),
+                    "taxable_amount": format_money(taxable),
+                    "tax_amount": format_money(tax),
+                    "invoice_total": format_money(invoice_total),
+                    "created_at": created_at.isoformat(),
+                })
 
     if not invoices or not sales:
         raise ValueError(
@@ -823,18 +877,18 @@ def validate_generated_data(
     invoice_lookup = {}
     sales_ids = set()
     invoice_item_pairs = set()
-
     invoiced_quantity_by_item = defaultdict(int)
+    sales_by_invoice = defaultdict(list)
 
+    # Build invoice lookup and check invoice/order relationships.
     for invoice in invoices:
 
         invoice_id = invoice["invoice_id"]
         order_id = invoice["order_id"]
 
         if invoice_id in invoice_lookup:
-            errors.append(
-                f"Duplicate invoice_id: {invoice_id}"
-            )
+            errors.append(f"Duplicate invoice_id: {invoice_id}")
+            continue
 
         invoice_lookup[invoice_id] = invoice
 
@@ -842,12 +896,56 @@ def validate_generated_data(
             errors.append(
                 f"Invoice references unknown order: {invoice_id}"
             )
-
         elif order_lookup[order_id]["order_status"] != "CONFIRMED":
             errors.append(
                 f"Invoice generated for non-confirmed order: {invoice_id}"
             )
 
+        if invoice["invoice_status"] not in INVOICE_STATUSES:
+            errors.append(
+                f"Unsupported invoice status: {invoice_id}"
+            )
+
+    # Check replacement links after the complete invoice lookup exists.
+    for invoice in invoices:
+
+        invoice_id = invoice["invoice_id"]
+        status = invoice["invoice_status"]
+        replaces_id = invoice.get("replaces_invoice_id", "")
+        replaced_by_id = invoice.get("replaced_by_invoice_id", "")
+
+        if status == "VOID":
+            replacement = invoice_lookup.get(replaced_by_id)
+
+            if not replaced_by_id or replacement is None:
+                errors.append(
+                    f"VOID invoice has no valid replacement: {invoice_id}"
+                )
+                continue
+
+            if (
+                replacement["invoice_status"] != "ISSUED"
+                or replacement.get("replaces_invoice_id") != invoice_id
+                or replacement["order_id"] != invoice["order_id"]
+            ):
+                errors.append(
+                    f"Invalid replacement relationship: {invoice_id}"
+                )
+
+        elif replaces_id:
+            original = invoice_lookup.get(replaces_id)
+
+            if (
+                original is None
+                or original["invoice_status"] != "VOID"
+                or original.get("replaced_by_invoice_id") != invoice_id
+                or original["order_id"] != invoice["order_id"]
+            ):
+                errors.append(
+                    f"Invalid original-invoice relationship: {invoice_id}"
+                )
+
+    # Check sales-line references and count only ISSUED quantities.
     for row in sales:
 
         sales_id = row["sales_id"]
@@ -855,20 +953,20 @@ def validate_generated_data(
         order_item_id = row["order_item_id"]
 
         if sales_id in sales_ids:
-            errors.append(
-                f"Duplicate sales_id: {sales_id}"
-            )
-
+            errors.append(f"Duplicate sales_id: {sales_id}")
         sales_ids.add(sales_id)
 
-        if invoice_id not in invoice_lookup:
+        invoice = invoice_lookup.get(invoice_id)
+
+        if invoice is None:
             errors.append(
                 f"Sales row references unknown invoice: {sales_id}"
             )
             continue
 
-        invoice_order_id = invoice_lookup[invoice_id]["order_id"]
+        sales_by_invoice[invoice_id].append(row)
 
+        invoice_order_id = invoice["order_id"]
         matching_items = [
             item
             for item in items_by_order.get(invoice_order_id, [])
@@ -887,70 +985,123 @@ def validate_generated_data(
             errors.append(
                 f"Duplicate order item on invoice: {pair}"
             )
-
         invoice_item_pairs.add(pair)
 
         quantity = int(row["invoiced_quantity"])
 
         if quantity <= 0:
-            errors.append(
-                f"Invalid invoiced quantity: {sales_id}"
-            )
+            errors.append(f"Invalid invoiced quantity: {sales_id}")
 
-        invoiced_quantity_by_item[order_item_id] += quantity
+        if invoice["invoice_status"] == "ISSUED":
+            invoiced_quantity_by_item[order_item_id] += quantity
 
-    # Total invoiced quantity cannot exceed ordered quantity.
-    for order_id, items in items_by_order.items():
-
+    # Only ISSUED invoices count toward fulfilled quantity.
+    for items in items_by_order.values():
         for item in items:
-
             item_id = item["order_item_id"]
-
-            total_invoiced = (
-                invoiced_quantity_by_item.get(item_id, 0)
-            )
+            total_invoiced = invoiced_quantity_by_item.get(item_id, 0)
 
             if total_invoiced > item["ordered_quantity"]:
                 errors.append(
-                    f"Invoiced quantity exceeds ordered quantity: "
+                    f"ISSUED invoiced quantity exceeds ordered quantity: "
                     f"{item_id}"
                 )
 
-    # Check invoice header totals against their sales lines.
-    sales_by_invoice = defaultdict(list)
+    # Check that every VOID invoice has the same sales details
+    # as its replacement invoice.
+    comparison_fields = (
+        "order_item_id",
+        "product_id",
+        "invoiced_quantity",
+        "unit_price",
+        "unit_cost_at_invoice",
+        "gross_amount",
+        "discount_pct",
+        "discount_amount",
+        "taxable_amount",
+        "tax_rate_pct",
+        "tax_amount",
+        "line_total",
+    )
 
-    for row in sales:
-        sales_by_invoice[row["invoice_id"]].append(row)
+    for invoice in invoices:
+        if invoice["invoice_status"] != "VOID":
+            continue
 
+        original_id = invoice["invoice_id"]
+        replacement_id = invoice.get("replaced_by_invoice_id", "")
+
+        if replacement_id not in invoice_lookup:
+            continue
+
+        original_lines = sorted(
+            sales_by_invoice[original_id],
+            key=lambda row: row["order_item_id"],
+        )
+        replacement_lines = sorted(
+            sales_by_invoice[replacement_id],
+            key=lambda row: row["order_item_id"],
+        )
+
+        original_values = [
+            tuple(row[field] for field in comparison_fields)
+            for row in original_lines
+        ]
+        replacement_values = [
+            tuple(row[field] for field in comparison_fields)
+            for row in replacement_lines
+        ]
+
+        if original_values != replacement_values:
+            errors.append(
+                f"Replacement sales lines do not match VOID invoice: "
+                f"{original_id}"
+            )
+
+    # Check invoice header totals against their own sales lines.
     for invoice_id, invoice in invoice_lookup.items():
 
         invoice_lines = sales_by_invoice[invoice_id]
 
         expected_totals = {
             "subtotal_amount": sum(
-                (Decimal(row["gross_amount"]) for row in invoice_lines),
+                (
+                    Decimal(row["gross_amount"])
+                    for row in invoice_lines
+                ),
                 ZERO,
             ),
             "discount_amount": sum(
-                (Decimal(row["discount_amount"]) for row in invoice_lines),
+                (
+                    Decimal(row["discount_amount"])
+                    for row in invoice_lines
+                ),
                 ZERO,
             ),
             "taxable_amount": sum(
-                (Decimal(row["taxable_amount"]) for row in invoice_lines),
+                (
+                    Decimal(row["taxable_amount"])
+                    for row in invoice_lines
+                ),
                 ZERO,
             ),
             "tax_amount": sum(
-                (Decimal(row["tax_amount"]) for row in invoice_lines),
+                (
+                    Decimal(row["tax_amount"])
+                    for row in invoice_lines
+                ),
                 ZERO,
             ),
             "invoice_total": sum(
-                (Decimal(row["line_total"]) for row in invoice_lines),
+                (
+                    Decimal(row["line_total"])
+                    for row in invoice_lines
+                ),
                 ZERO,
             ),
         }
 
         for field, expected_value in expected_totals.items():
-
             actual_value = Decimal(invoice[field])
 
             if actual_value != expected_value:
@@ -959,8 +1110,7 @@ def validate_generated_data(
                 )
 
     if errors:
-
-        print("\nINVOICE GENERATION VALIDATION FAILED")
+        print("\\nINVOICE GENERATION VALIDATION FAILED")
 
         for error in errors[:30]:
             print(f"ERROR: {error}")
@@ -1068,6 +1218,16 @@ def main():
         },
     )
 
+    selected_order_ids = {
+        str(order["order_id"]).strip()
+        for order in orders
+    }
+    order_items = [
+        item
+        for item in order_items
+        if str(item["order_id"]).strip() in selected_order_ids
+    ]
+
     products = load_products(PRODUCTS_FILE)
     tax_lookup = load_tax_config(TAX_FILE)
 
@@ -1135,6 +1295,8 @@ def main():
         "invoice_date",
         "payment_due_date",
         "invoice_status",
+        "replaces_invoice_id",
+        "replaced_by_invoice_id",
         "currency_code",
         "subtotal_amount",
         "discount_amount",

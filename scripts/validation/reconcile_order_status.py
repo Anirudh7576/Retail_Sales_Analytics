@@ -24,28 +24,28 @@ DEFAULT_ORDERS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "orders"
-    / "orders_20261118_121559_771171.csv"
+    / "orders_20261121_110357_588520.csv"
 )
 
 DEFAULT_ORDER_ITEMS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "order_items"
-    / "order_items_20261119_104252_195977.csv"
+    / "order_items_20261121_113526_555717.csv"
 )
 
 DEFAULT_INVOICES_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "invoices"
-    / "invoices_20261119_111536_710746.csv"
+    / "invoices_20261123_162037_233431.csv"
 )
 
 DEFAULT_SALES_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "sales"
-    / "sales_20261119_111536_710746.csv"
+    / "sales_20261123_162037_233431.csv"
 )
 
 OUTPUT_DIR = (
@@ -245,6 +245,23 @@ def calculate_fulfilled_quantities(
     seen_sales_ids = set()
     seen_invoice_items = set()
 
+    # Validate invoice headers even if an invoice has no sales rows.
+    for invoice_id, invoice in invoice_lookup.items():
+        order_id = invoice["order_id"]
+
+        if order_id not in order_lookup:
+            raise ValueError(
+                f"Invoice references unknown order: {invoice_id}"
+            )
+
+        if (
+            invoice["invoice_status"] == "ISSUED"
+            and order_lookup[order_id]["original_status"] == "CANCELLED"
+        ):
+            raise ValueError(
+                f"Cancelled order {order_id} has an ISSUED invoice."
+            )
+
     for line in sales:
 
         sales_id = str(line["sales_id"]).strip()
@@ -319,13 +336,6 @@ def calculate_fulfilled_quantities(
             continue
 
         order = order_lookup[invoice_order_id]
-
-        if order["original_status"] == "CANCELLED":
-            raise ValueError(
-                f"Cancelled order {invoice_order_id} "
-                f"has an ISSUED invoice."
-            )
-
         order["fulfilled_quantity"] += quantity
 
     # Ensure issued quantities do not exceed ordered quantities.

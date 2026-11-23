@@ -136,20 +136,19 @@ def load_transaction_dates(date_records: list) -> list:
 
     return transaction_dates
 
-
 def prepare_mappings(
     mappings: list,
     retailer_ids: set,
-    distributor_ids: set
-) -> list:
-    """Validate and prepare distributor-retailer assignments."""
+    distributor_ids: set,
+) -> dict:
+    """Validate mappings and group them by retailer."""
 
-    prepared = []
+    mappings_by_retailer = {}
 
     for index, record in enumerate(mappings):
 
-        retailer_id = record["retailer_id"]
-        distributor_id = record["distributor_id"]
+        retailer_id = str(record["retailer_id"]).strip()
+        distributor_id = str(record["distributor_id"]).strip()
 
         if retailer_id not in retailer_ids:
             raise ValueError(
@@ -176,96 +175,134 @@ def prepare_mappings(
                 f"Mapping record {index}: Invalid effective period."
             )
 
-        prepared.append({
-            "retailer_id": retailer_id,
+        mappings_by_retailer.setdefault(
+            retailer_id, []
+        ).append({
             "distributor_id": distributor_id,
             "effective_start_date": start_date,
             "effective_end_date": end_date,
         })
 
-    return prepared
+    if not mappings_by_retailer:
+        raise ValueError("No valid mappings found.")
+
+    return mappings_by_retailer
+
 
 
 def get_active_mappings(
     order_date: date,
-    mappings: list,
-    cache: dict
-) -> list:
-    """Get assignments valid on a particular order date."""
+    mappings_by_retailer: dict,
+    cache: dict,
+) -> tuple:
+    """Get active retailer-distributor mappings for a date."""
 
     if order_date not in cache:
 
-        cache[order_date] = [
-            mapping
-            for mapping in mappings
-            if (
-                mapping["effective_start_date"]
-                <= order_date
-                <= mapping["effective_end_date"]
+        active_mappings_by_retailer = {}
+
+        for retailer_id, retailer_mappings in mappings_by_retailer.items():
+
+            active_mappings = [
+                mapping
+                for mapping in retailer_mappings
+                if (
+                    mapping["effective_start_date"]
+                    <= order_date
+                    <= mapping["effective_end_date"]
+                )
+            ]
+
+            if active_mappings:
+                active_mappings_by_retailer[retailer_id] = (
+                    active_mappings
+                )
+
+        active_retailer_ids = list(
+            active_mappings_by_retailer.keys()
+        )
+
+        if not active_retailer_ids:
+            raise ValueError(
+                f"No active retailer mappings for {order_date}"
             )
-        ]
+
+        cache[order_date] = (
+            active_retailer_ids,
+            active_mappings_by_retailer,
+        )
 
     return cache[order_date]
 
 
+
 def generate_order_record(
     order_number: int,
-    transaction_dates: list,
-    active_mappings: list,
+    order_date: date,
+    active_retailer_ids: list,
+    active_mappings_by_retailer: dict,
     sales_channel_ids: list,
-    rng: random.Random
+    rng: random.Random,
 ) -> dict:
-    """Generate one order header."""
-
-    order_date = rng.choice(transaction_dates)
+    """Generate one order header using uniform retailer selection."""
 
     order_id = (
         f"{ORDER_ID_PREFIX}-{order_number:06d}"
     )
 
-    mapping = rng.choice(active_mappings)
+    # Step 1: Select retailer uniformly.
+    retailer_id = rng.choice(active_retailer_ids)
 
+    # Step 2: Select one of its active distributors.
+    retailer_mappings = active_mappings_by_retailer[
+        retailer_id
+    ]
+
+    selected_mapping = rng.choice(retailer_mappings)
+
+    distributor_id = selected_mapping["distributor_id"]
+
+    # Step 3: Select sales channel.
     sales_channel_id = rng.choice(
         sales_channel_ids
     )
 
+    # Step 4: Generate delivery date.
     delivery_days = rng.randint(
         MIN_DELIVERY_DAYS,
-        MAX_DELIVERY_DAYS
+        MAX_DELIVERY_DAYS,
     )
 
     requested_delivery_date = (
         order_date + timedelta(days=delivery_days)
     )
 
-    # Keep requested delivery within the configured
-    # transaction year for this initial synthetic dataset.
-    requested_delivery_date = min(
-        requested_delivery_date,
-        TRANSACTION_END_DATE
-    )
+    # Do not cap delivery date at December 31.
+    # The order date is restricted to the transaction year.
 
+    # Step 5: Generate order status.
     order_status = (
         "CANCELLED"
         if rng.random() < ORDER_CANCELLATION_RATE
         else "CONFIRMED"
     )
 
+    # Step 6: Generate order timestamp.
     order_time = time(
         hour=rng.randint(8, 19),
         minute=rng.choice([0, 15, 30, 45]),
-        second=rng.randint(0, 59)
+        second=rng.randint(0, 59),
     )
 
     created_at = datetime.combine(
         order_date,
-        order_time
+        order_time,
     )
 
     return {
         "order_id": order_id,
-        "retailer_id": mapping["retailer_id"],
-        "distributor_id": mapping["distributor_id"],
+        "retailer_id": retailer_id,
+        "distributor_id": distributor_id,
         "sales_channel_id": sales_channel_id,
         "order_date": order_date.isoformat(),
         "requested_delivery_date": (
@@ -274,11 +311,11 @@ def generate_order_record(
         "order_status": order_status,
         "created_at": created_at.isoformat(
             sep=" ",
-            timespec="seconds"
+            timespec="seconds",
         ),
         "updated_at": created_at.isoformat(
             sep=" ",
-            timespec="seconds"
+            timespec="seconds",
         ),
     }
 
@@ -287,61 +324,59 @@ def validate_orders(
     orders: list,
     retailer_ids: set,
     distributor_ids: set,
-    sales_channel_ids: set
+    sales_channel_ids: set,
+    mappings_by_retailer: dict,
 ) -> bool:
-    """Perform initial order-header validations."""
+    """Validate order headers and active retailer assignments."""
 
     errors = []
-
     seen_order_ids = set()
 
-    for index, order in enumerate(orders):
+    for order in orders:
 
         order_id = order["order_id"]
+        retailer_id = order["retailer_id"]
+        distributor_id = order["distributor_id"]
 
         if order_id in seen_order_ids:
-            errors.append(
-                f"Duplicate order_id: {order_id}"
-            )
+            errors.append(f"Duplicate order_id: {order_id}")
 
         seen_order_ids.add(order_id)
 
-        if order["retailer_id"] not in retailer_ids:
-            errors.append(
-                f"Invalid retailer_id in {order_id}"
-            )
+        if retailer_id not in retailer_ids:
+            errors.append(f"Invalid retailer_id in {order_id}")
 
-        if order["distributor_id"] not in distributor_ids:
-            errors.append(
-                f"Invalid distributor_id in {order_id}"
-            )
+        if distributor_id not in distributor_ids:
+            errors.append(f"Invalid distributor_id in {order_id}")
 
         if order["sales_channel_id"] not in sales_channel_ids:
-            errors.append(
-                f"Invalid sales_channel_id in {order_id}"
-            )
+            errors.append(f"Invalid sales_channel_id in {order_id}")
 
-        order_date = parse_master_date(
-            order["order_date"]
-        )
+        order_date = parse_master_date(order["order_date"])
 
         delivery_date = parse_master_date(
             order["requested_delivery_date"]
         )
 
-        if order_date < TRANSACTION_START_DATE:
+        if not (
+            TRANSACTION_START_DATE
+            <= order_date
+            <= TRANSACTION_END_DATE
+        ):
             errors.append(
-                f"Order date before configured period: {order_id}"
+                f"Order date outside configured period: {order_id}"
             )
 
-        if order_date > TRANSACTION_END_DATE:
-            errors.append(
-                f"Order date after configured period: {order_id}"
-            )
+        delivery_days = (delivery_date - order_date).days
 
-        if delivery_date < order_date:
+        if not (
+            MIN_DELIVERY_DAYS
+            <= delivery_days
+            <= MAX_DELIVERY_DAYS
+        ):
             errors.append(
-                f"Delivery date before order date: {order_id}"
+                f"Invalid delivery lead time in {order_id}: "
+                f"{delivery_days} days"
             )
 
         if order["order_status"] not in {
@@ -352,8 +387,26 @@ def validate_orders(
                 f"Invalid initial order status: {order_id}"
             )
 
+        retailer_mappings = mappings_by_retailer.get(
+            retailer_id, []
+        )
+
+        valid_assignment = any(
+            mapping["distributor_id"] == distributor_id
+            and mapping["effective_start_date"] <= order_date
+            <= mapping["effective_end_date"]
+            for mapping in retailer_mappings
+        )
+
+        if not valid_assignment:
+            errors.append(
+                f"Invalid or inactive retailer-distributor mapping "
+                f"in {order_id}"
+            )
+
     if errors:
-        for error in errors:
+
+        for error in errors[:50]:
             logger.error(error)
 
         raise ValueError(
@@ -365,7 +418,6 @@ def validate_orders(
     )
 
     return True
-
 
 def save_orders(orders: list) -> Path:
     """Save generated orders to a timestamped CSV."""
@@ -442,23 +494,23 @@ def main():
     dates = load_master_data("dates")
 
     retailer_ids = {
-        record["retailer_id"]
+        str(record["retailer_id"]).strip()
         for record in retailers
     }
 
     distributor_ids = {
-        record["distributor_id"]
+        str(record["distributor_id"]).strip()
         for record in distributors
     }
 
     sales_channel_ids = [
-        record["sales_channel_id"]
+        str(record["sales_channel_id"]).strip()
         for record in sales_channels
     ]
 
     transaction_dates = load_transaction_dates(dates)
 
-    prepared_mappings = prepare_mappings(
+    mappings_by_retailer = prepare_mappings(
         mappings,
         retailer_ids,
         distributor_ids
@@ -477,47 +529,65 @@ def main():
     )
 
     logger.info(
-        f"Loaded distributor-retailer mappings: "
-        f"{len(prepared_mappings):,}"
+    f"Loaded distributor-retailer mappings: "
+    f"{sum(len(items) for items in mappings_by_retailer.values()):,}"
     )
 
-    # Cache active mappings by order date.
-    mapping_cache = {}
+    logger.info(
+    f"Retailers with mappings: {len(mappings_by_retailer):,}"
+    )
 
-    orders = []
+    # Assign dates first, then process orders grouped by date.
+    # This avoids retaining a large active-mapping dictionary for every
+    # transaction date in memory during 100,000-order generation.
+    order_numbers_by_date = {}
 
     for order_number in range(1, args.limit + 1):
-
         order_date = rng.choice(transaction_dates)
-
-        active_mappings = get_active_mappings(
-            order_date,
-            prepared_mappings,
-            mapping_cache
+        order_numbers_by_date.setdefault(order_date, []).append(
+            order_number
         )
 
-        if not active_mappings:
-            raise ValueError(
-                f"No active distributor-retailer mapping "
-                f"for {order_date}."
+    # Preallocate by order number so the final CSV remains in order-ID order.
+    orders = [None] * args.limit
+    generated_count = 0
+
+    for order_date, order_numbers in order_numbers_by_date.items():
+
+        (
+            active_retailer_ids,
+            active_mappings_by_retailer,
+        ) = get_active_mappings(
+            order_date,
+            mappings_by_retailer,
+            cache={},
+        )
+
+        for order_number in order_numbers:
+
+            order = generate_order_record(
+                order_number=order_number,
+                order_date=order_date,
+                active_retailer_ids=active_retailer_ids,
+                active_mappings_by_retailer=active_mappings_by_retailer,
+                sales_channel_ids=sales_channel_ids,
+                rng=rng,
             )
 
-        # Generate the order using the selected date.
-        order = generate_order_record(
-            order_number=order_number,
-            transaction_dates=[order_date],
-            active_mappings=active_mappings,
-            sales_channel_ids=sales_channel_ids,
-            rng=rng
-        )
+            orders[order_number - 1] = order
+            generated_count += 1
 
-        orders.append(order)
+            if generated_count % 10000 == 0:
+                logger.info(
+                    f"Generated orders: {generated_count:,}/{args.limit:,}"
+                )
 
     validate_orders(
-        orders,
-        retailer_ids,
-        distributor_ids,
-        set(sales_channel_ids)
+    orders=orders,
+    retailer_ids=retailer_ids,
+    distributor_ids=distributor_ids,
+    sales_channel_ids=set(sales_channel_ids),
+    mappings_by_retailer=mappings_by_retailer,
     )
 
     save_orders(orders)
