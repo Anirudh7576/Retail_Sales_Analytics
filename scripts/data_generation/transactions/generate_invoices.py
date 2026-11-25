@@ -39,14 +39,14 @@ DEFAULT_ORDERS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "orders"
-    / "orders_20261121_110357_588520.csv"
+    / "orders_20261123_164930_050077.csv"
 )
 
 DEFAULT_ORDER_ITEMS_FILE = (
     PROJECT_ROOT
     / TRANSACTION_OUTPUT_DIR
     / "order_items"
-    / "order_items_20261121_113526_555717.csv"
+    / "order_items_20261123_165335_878448.csv"
 )
 
 PRODUCTS_FILE = (

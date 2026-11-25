@@ -1345,8 +1345,8 @@
 
 # Read CSV file
 
-from pathlib import Path
-import pandas as pd
+# from pathlib import Path
+# import pandas as pd
 
 # file_path = Path(r"C:\Users\Anirudh Gogikar\Downloads\START-Master-Pivot-Tables.xlsx")
 
@@ -1398,8 +1398,8 @@ import pandas as pd
 # with open(destination_path, mode = "w", newline= "", encoding = "utf-8") as file:
 #         json.dump(data, file, indent = 4, ensure_ascii= False)
 
-from pathlib import Path
-import csv
+# from pathlib import Path
+# import csv
 
 # folder_path = Path(r"C:\Users\Anirudh Gogikar\Desktop\project sample data/")
 # file_paths = folder_path.glob("*csv")
@@ -1453,3 +1453,91 @@ import csv
 #         print(f"FAILED: {file_path.name} - {error}")
 
 # =============================================================================
+
+import pandas as pd
+
+old_data = pd.DataFrame([
+    {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
+    {"customer_id": 102, "customer_name": "David", "city": "Mumbai"},
+    {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
+]).set_index("customer_id")
+
+new_data = pd.DataFrame([
+    {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
+    {"customer_id": 102, "customer_name": "David", "city": "Pune"},
+    {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
+]).set_index("customer_id")
+
+common_ids = set(old_data.index) & set(new_data.index)
+
+modified_ids = []
+
+# for customer_id in common_ids:
+
+#     if not old_data.loc[customer_id].equals(
+#         new_data.loc[customer_id]
+#     ):
+#         modified_ids.append(customer_id)
+
+# print("Modified customer IDs:", modified_ids)
+
+customers_old = [
+    {
+        "customer_id": 101,
+        "customer_name": "John",
+        "city": "Hyderabad",
+        "status": "Active"
+    },
+    {
+        "customer_id": 102,
+        "customer_name": "David",
+        "city": "Mumbai",
+        "status": "Active"
+    },
+    {
+        "customer_id": 103,
+        "customer_name": "Smith",
+        "city": "Bangalore",
+        "status": "Active"
+    },
+    {
+        "customer_id": 104,
+        "customer_name": "Peter",
+        "city": "Chennai",
+        "status": "Active"
+    }
+]
+
+customers_new = [
+    {
+        "customer_id": 101,
+        "customer_name": "John",
+        "city": "Hyderabad",
+        "status": "Active"
+    },
+    {
+        "customer_id": 102,
+        "customer_name": "David",
+        "city": "Pune",
+        "status": "Active"
+    },
+    {
+        "customer_id": 103,
+        "customer_name": "Smith",
+        "city": "Bangalore",
+        "status": "Active"
+    },
+    {
+        "customer_id": 105,
+        "customer_name": "Asha",
+        "city": "Chennai",
+        "status": "Active"
+    }
+]
+
+customers_old_keys = set(customers_old.keys())
+print(customers_old_keys)
+
+customers_new_keys = set(customers_new.keys())
+print(customers_new_keys)
+
