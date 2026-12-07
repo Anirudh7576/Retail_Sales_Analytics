@@ -1,0 +1,105 @@
+{
+    "batch_id": "20261204_193848_688569",
+    "status": "SUCCESS",
+    "created_at": "2026-12-04T19:38:50.386837+05:30",
+    "order_count_requested": 100,
+    "master_data": {
+        "categories": {
+            "path": "data/generated/master/categories/categories_20261117_120935_773817.json",
+            "size_bytes": 698,
+            "sha256": "344b83de4108838a518f429d32daf8220ca98d36aff5aeb22faea69d32573c6e"
+        },
+        "brands": {
+            "path": "data/generated/master/brands/brands_20261117_120946_414956.json",
+            "size_bytes": 584,
+            "sha256": "551daa55f403aecccf5875ed5250bc9a4d2b4215583447237126103b6c809fa7"
+        },
+        "subcategories": {
+            "path": "data/generated/master/subcategories/subcategories_20261117_121026_894659.json",
+            "size_bytes": 4002,
+            "sha256": "59eaec74519d562cf547f733eae448ebcb94d25126c18b9a7d5b559f8a0417be"
+        },
+        "uom": {
+            "path": "data/generated/master/uom/uom_20261117_120956_389234.json",
+            "size_bytes": 947,
+            "sha256": "9cbc9d758c7c6992892f7848d26091968a76862d2daf858f9fba2b822ec18702"
+        },
+        "packaging_types": {
+            "path": "data/generated/master/packaging_types/packaging_types_20261117_121015_918155.json",
+            "size_bytes": 703,
+            "sha256": "60f53249c858e602d7839a497f515030b00817b75a89d74a68a8b6af28eb355a"
+        },
+        "products": {
+            "path": "data/generated/master/products/products_20261117_121046_696071.json",
+            "size_bytes": 222549,
+            "sha256": "05eec5553106379b77ab6fbf13af269550d62299846822f1ccd810fd4b36aed1"
+        },
+        "geography": {
+            "path": "data/generated/master/geography/geography_20261113_185511_064526.json",
+            "size_bytes": 7279,
+            "sha256": "1f86d41d43e36ac82b8445bfbb6f09115b85884812d90da94395f1885b83531e"
+        },
+        "distributors": {
+            "path": "data/generated/master/distributors/distributors_20261113_190154_088841.json",
+            "size_bytes": 13464,
+            "sha256": "8116b002a2c691e494c2e7baa7b00766ff6dfccca04c1b34003bc69d343229e8"
+        },
+        "retailers": {
+            "path": "data/generated/master/retailers/retailers_20261114_094359_702908.json",
+            "size_bytes": 3379272,
+            "sha256": "55ef077e694b144dd10122e1dfc87488f947712e9c79aab18c3c0e8ec2fb641d"
+        },
+        "warehouses": {
+            "path": "data/generated/master/warehouses/warehouses_20261114_094830_788172.json",
+            "size_bytes": 6426,
+            "sha256": "f4d27a413df6741f941356b3207a250e6373c36746c2b4cb249a58345ecf1b7e"
+        },
+        "sales_channels": {
+            "path": "data/generated/master/sales_channels/sales_channels_20261114_100412_690844.json",
+            "size_bytes": 936,
+            "sha256": "992a37d4e0db6fb746f2f34b04586f1d297174935cc6d0b8fedfc71fb46bf350"
+        },
+        "distributor_retailer_mappings": {
+            "path": "data/generated/master/distributor_retailer_mappings/distributor_retailer_mappings_20261114_100538_045964.json",
+            "size_bytes": 4919684,
+            "sha256": "58a7d5aaa5f0b125eb0ad1a81c0c6fca26df714d74fb7d6d1828af7257ca22fe"
+        },
+        "dates": {
+            "path": "data/generated/master/dates/dates_20261114_102722_852077.json",
+            "size_bytes": 235852,
+            "sha256": "2ddf264a20a764547f2cd39dbc85b3c807971cf3e9e4e9bda68cb346e60b51b0"
+        }
+    },
+    "files": {
+        "orders": {
+            "path": "data/generated/transactions/orders/orders_20261204_193848_688569.csv",
+            "record_count": 100,
+            "size_bytes": 9566,
+            "sha256": "7d66ae62fba05bbc03c4926c17332fcf31b0ba67e00f2448612193db8a01eb91"
+        },
+        "order_items": {
+            "path": "data/generated/transactions/order_items/order_items_20261204_193848_688569.csv",
+            "record_count": 293,
+            "size_bytes": 18463,
+            "sha256": "5f5f948c6b72f310e44291ce6ec799d1f6400744a013a2861df03aa788a4f5f9"
+        },
+        "invoices": {
+            "path": "data/generated/transactions/invoices/invoices_20261204_193848_688569.csv",
+            "record_count": 139,
+            "size_bytes": 16594,
+            "sha256": "819c47ca49ef737bf739dea4eb244878c7ea72d65bf4cbddf1a457fde77fcfbe"
+        },
+        "sales": {
+            "path": "data/generated/transactions/sales/sales_20261204_193848_688569.csv",
+            "record_count": 400,
+            "size_bytes": 41679,
+            "sha256": "217cdae7a7cd42dfc6900ae217930e148dbac48901f18dc1c8ecabcbcad3b631"
+        },
+        "reconciled_orders": {
+            "path": "data/generated/transactions/orders_reconciled/orders_reconciled_20261204_193848_688569.csv",
+            "record_count": 100,
+            "size_bytes": 15945,
+            "sha256": "087b16a250f1c9fc0509f27766027445392c5be76b032f8218d4128939803467"
+        }
+    }
+}

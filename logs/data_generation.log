@@ -486,3 +486,93 @@ ValueError: Missing case quantity for Face Wash
 2026-11-23 16:49:30 | INFO | fmcg_sales | Order validation successful. Records: 100,000
 2026-11-23 16:49:30 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261123_164930_050077.csv
 2026-11-23 16:49:30 | INFO | fmcg_sales | Order generation completed. Records: 100,000
+2026-12-04 18:16:19 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:16:19 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:16:19 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:16:19 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:16:19 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:16:19 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:16:20 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:16:20 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_181620_331833.csv
+2026-12-04 18:16:20 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_181620_331833.csv
+2026-12-04 18:16:42 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:16:42 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:16:42 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:16:42 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:16:42 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:16:42 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:16:43 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:16:43 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_181642_487259.csv
+2026-12-04 18:16:43 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_181642_487259.csv
+2026-12-04 18:20:08 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:20:08 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:20:08 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:20:08 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:20:08 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:20:08 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:20:09 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:20:09 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_182008_180048.csv
+2026-12-04 18:20:09 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_182008_180048.csv
+2026-12-04 18:38:13 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:38:13 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:38:13 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:38:13 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:38:13 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:38:13 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:38:14 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:38:14 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_183813_075141.csv
+2026-12-04 18:38:14 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_183813_075141.csv
+2026-12-04 18:42:19 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:42:19 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:42:19 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:42:19 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:42:19 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:42:19 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:42:20 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:42:20 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_184219_064905.csv
+2026-12-04 18:42:20 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_184219_064905.csv
+2026-12-04 18:48:31 | INFO | fmcg_sales | Order generation started.
+2026-12-04 18:48:31 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 18:48:31 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 18:48:31 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 18:48:31 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 18:48:31 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 18:48:31 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 18:48:31 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_184830_899961.csv
+2026-12-04 18:48:31 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_184830_899961.csv
+2026-12-04 19:28:11 | INFO | fmcg_sales | Order generation started.
+2026-12-04 19:28:11 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 19:28:11 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 19:28:11 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 19:28:11 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 19:28:11 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 19:28:12 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 19:28:12 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_192811_608487.csv
+2026-12-04 19:28:12 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_192811_608487.csv
+2026-12-04 19:38:48 | INFO | fmcg_sales | Order generation started.
+2026-12-04 19:38:48 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-04 19:38:48 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-04 19:38:48 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-04 19:38:48 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-04 19:38:48 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-04 19:38:49 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-04 19:38:49 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_193848_688569.csv
+2026-12-04 19:38:49 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261204_193848_688569.csv
+2026-12-07 15:27:16 | INFO | fmcg_sales | Order generation started.
+2026-12-07 15:27:16 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-07 15:27:16 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-07 15:27:16 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-07 15:27:16 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-07 15:27:16 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-07 15:27:17 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-07 15:27:17 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152716_018453.csv
+2026-12-07 15:27:17 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152716_018453.csv
+2026-12-07 15:29:38 | INFO | fmcg_sales | Order generation started.
+2026-12-07 15:29:38 | INFO | fmcg_sales | Loaded retailers: 20,000
+2026-12-07 15:29:38 | INFO | fmcg_sales | Loaded distributors: 100
+2026-12-07 15:29:38 | INFO | fmcg_sales | Loaded transaction dates: 365
+2026-12-07 15:29:38 | INFO | fmcg_sales | Loaded distributor-retailer mappings: 25,000
+2026-12-07 15:29:38 | INFO | fmcg_sales | Retailers with mappings: 20,000
+2026-12-07 15:29:39 | INFO | fmcg_sales | Order validation successful. Records: 100
+2026-12-07 15:29:39 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152938_188627.csv
+2026-12-07 15:29:39 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152938_188627.csv

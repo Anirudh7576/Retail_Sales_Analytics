@@ -237,7 +237,7 @@
 # destination_path = Path(r"C:/Users/Anirudh Gogikar/Downloads/kaggle/csv_file_loading_20260902_163008.csv")
 
 # df = pd.read_csv(destination_path)
-# df = df.drop_duplicates()
+# df = df.drop_result()
 
 # print(len(df))
 # =============================================================
@@ -408,7 +408,7 @@
 
 #     chunk["SalesAmount"] = chunk["SalesAmount"].fillna(0)
 
-#     chunk = chunk.drop_duplicates(
+#     chunk = chunk.drop_result(
 #         subset=["SalesID"]
 #     )
 
@@ -1112,7 +1112,7 @@
 # )
 
 # df["absolute_amount"] = abs(df["profit_amount"])
-# df = df.drop_duplicates()
+# df = df.drop_result()
 # print(df)
 
 # =================================================================================
@@ -1185,7 +1185,7 @@
 # def status_valid_file():
 #      status_valid_file == check_valid_file()
 
-#      if status_valid_file:
+#      if status_valid_file: 
 #           print("file is valid")
 
 #      else:
@@ -1260,7 +1260,7 @@
 # def transformation(df):
 
 #     df = df.copy()
-#     df = df.drop_duplicates()
+#     df = df.drop_result()
 
 #     return df
 
@@ -1454,23 +1454,23 @@
 
 # =============================================================================
 
-import pandas as pd
+# import pandas as pd
 
-old_data = pd.DataFrame([
-    {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
-    {"customer_id": 102, "customer_name": "David", "city": "Mumbai"},
-    {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
-]).set_index("customer_id")
+# old_data = pd.DataFrame([
+#     {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
+#     {"customer_id": 102, "customer_name": "David", "city": "Mumbai"},
+#     {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
+# ]).set_index("customer_id")
 
-new_data = pd.DataFrame([
-    {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
-    {"customer_id": 102, "customer_name": "David", "city": "Pune"},
-    {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
-]).set_index("customer_id")
+# new_data = pd.DataFrame([
+#     {"customer_id": 101, "customer_name": "John", "city": "Hyderabad"},
+#     {"customer_id": 102, "customer_name": "David", "city": "Pune"},
+#     {"customer_id": 103, "customer_name": "Smith", "city": "Bangalore"}
+# ]).set_index("customer_id")
 
-common_ids = set(old_data.index) & set(new_data.index)
+# common_ids = set(old_data.index) & set(new_data.index)
 
-modified_ids = []
+# modified_ids = []
 
 # for customer_id in common_ids:
 
@@ -1481,63 +1481,249 @@ modified_ids = []
 
 # print("Modified customer IDs:", modified_ids)
 
-customers_old = [
-    {
-        "customer_id": 101,
-        "customer_name": "John",
-        "city": "Hyderabad",
-        "status": "Active"
-    },
-    {
-        "customer_id": 102,
-        "customer_name": "David",
-        "city": "Mumbai",
-        "status": "Active"
-    },
-    {
-        "customer_id": 103,
-        "customer_name": "Smith",
-        "city": "Bangalore",
-        "status": "Active"
-    },
-    {
-        "customer_id": 104,
-        "customer_name": "Peter",
-        "city": "Chennai",
-        "status": "Active"
-    }
-]
+# customers_old = [
+#     {
+#         "customer_id": 101,
+#         "customer_name": "John",
+#         "city": "Hyderabad",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 102,
+#         "customer_name": "David",
+#         "city": "Mumbai",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 103,
+#         "customer_name": "Smith",
+#         "city": "Bangalore",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 104,
+#         "customer_name": "Peter",
+#         "city": "Chennai",
+#         "status": "Active"
+#     }
+# ]
 
-customers_new = [
-    {
-        "customer_id": 101,
-        "customer_name": "John",
-        "city": "Hyderabad",
-        "status": "Active"
-    },
-    {
-        "customer_id": 102,
-        "customer_name": "David",
-        "city": "Pune",
-        "status": "Active"
-    },
-    {
-        "customer_id": 103,
-        "customer_name": "Smith",
-        "city": "Bangalore",
-        "status": "Active"
-    },
-    {
-        "customer_id": 105,
-        "customer_name": "Asha",
-        "city": "Chennai",
-        "status": "Active"
-    }
-]
+# customers_new = [
+#     {
+#         "customer_id": 101,
+#         "customer_name": "John",
+#         "city": "Hyderabad",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 102,
+#         "customer_name": "David",
+#         "city": "Pune",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 103,
+#         "customer_name": "Smith",
+#         "city": "Bangalore",
+#         "status": "Active"
+#     },
+#     {
+#         "customer_id": 105,
+#         "customer_name": "Asha",
+#         "city": "Chennai",
+#         "status": "Active"
+#     }
+# ]
 
-customers_old_keys = set(customers_old.keys())
-print(customers_old_keys)
+# customers_old_keys = set(customers_old.keys())
+# print(customers_old_keys)
 
-customers_new_keys = set(customers_new.keys())
-print(customers_new_keys)
+# customers_new_keys = set(customers_new.keys())
+# print(customers_new_keys)
+# ===================================================
+# create resuable ETL function
 
+# import pandas as pd
+# import logging
+# from pathlib import Path
+# import time
+
+# logging.basicConfig(
+#     level=logging.INFO,
+#     format="%(asctime)s - %(levelname)s - %(message)s"
+# )
+
+# def reusable_etl(
+#     source_file,
+#     target_file,
+#     required_columns,
+#     business_key,
+#     chunksize=10000
+# ):
+
+#     start_time = time.time()
+
+#     total_records = 0
+#     loaded_records = 0
+#     rejected_records = 0
+
+#     source_file = Path(source_file)
+#     target_file = Path(target_file)
+
+#     # Normalize configuration
+#     required_columns = [
+#         col.strip().lower() for col in required_columns
+#     ]
+
+#     business_key = business_key.strip().lower()
+
+#     try:
+
+#         # Check source file
+#         if not source_file.exists():
+#             raise FileNotFoundError(source_file)
+
+#         # Create destination directory
+#         target_file.parent.mkdir(
+#             parents=True,
+#             exist_ok=True
+#         )
+
+#         # Fresh full-load output
+#         if target_file.exists():
+#             target_file.unlink()
+
+#         # 1. Extract
+#         for chunk in pd.read_csv(
+#             source_file,
+#             chunksize=chunksize
+#         ):
+
+#             total_records += len(chunk)
+
+#             # 2. Validate
+#             chunk.columns = (
+#                 chunk.columns.str.strip().str.lower()
+#             )
+
+#             missing_columns = (
+#                 set(required_columns) - set(chunk.columns)
+#             )
+
+#             if missing_columns:
+#                 raise ValueError(
+#                     f"Missing columns: {missing_columns}"
+#                 )
+
+#             if business_key not in chunk.columns:
+#                 raise ValueError(
+#                     f"Business key missing: {business_key}"
+#                 )
+
+#             # 3. Transform
+#             original_count = len(chunk)
+
+#             # Remove records with missing business keys
+#             chunk = chunk.dropna(
+#                 subset=[business_key]
+#             )
+
+#             # Remove result within this batch
+#             chunk = chunk.drop_result(
+#                 subset=[business_key],
+#                 keep="last"
+#             )
+
+#             # Standardize string columns
+#             for column in chunk.select_dtypes(
+#                 include=["object", "string"]
+#             ).columns:
+
+#                 chunk[column] = (
+#                     chunk[column]
+#                     .astype("string")
+#                     .str.strip()
+#                 )
+
+#             # Calculate rejected records
+#             rejected_records += original_count - len(chunk)
+
+#             # 4. Load
+#             if not chunk.empty:
+
+#                 chunk.to_csv(
+#                     target_file,
+#                     mode="a",
+#                     header=not target_file.exists(),
+#                     index=False
+#                 )
+
+#                 loaded_records += len(chunk)
+
+#         # 5. Execution summary
+#         duration = time.time() - start_time
+
+#         # Count actual output records
+#         if target_file.exists():
+#             output_rows = sum(
+#                 1 for _ in open(
+#                     target_file,
+#                     encoding="utf-8"
+#                 )
+#             ) - 1
+#         else:
+#             output_rows = 0
+
+#         logging.info("ETL completed successfully")
+#         logging.info("Total records extracted: %s", total_records)
+#         logging.info("Total records loaded: %s", loaded_records)
+#         logging.info("Total records rejected: %s", rejected_records)
+#         logging.info("Output file rows: %s", output_rows)
+#         logging.info("Execution time: %.2f seconds", duration)
+
+#         return {
+#             "status": "SUCCESS",
+#             "extracted": total_records,
+#             "loaded": loaded_records,
+#             "rejected": rejected_records,
+#             "output_file_rows": output_rows,
+#             "duration": round(duration, 2)
+#         }
+
+#     except Exception:
+
+#         logging.exception("ETL pipeline failed")
+#         raise
+
+# source = Path(r"C:\Users\Anirudh Gogikar\Desktop\project sample data\START-Master-Pivot-Tables1.csv")
+# destination = Path(r"C:\Users\Anirudh Gogikar\Desktop\project sample data\Destination\output.csv")
+
+# result = reusable_etl(
+#                 source_file = source,
+#                 target_file = destination,
+#                 required_columns = ['id number', 'region', 'product', 'sales method', 'revenues', 'price per unit', 'cost per unit', 'date', 'expenses', 'quantity'],
+#                 business_key = "id number",
+#                 chunksize=1000000
+#             )
+
+# print(result)
+
+# ===============================
+
+list1 = [1,2,2,3,3,3,4,4,4,4]
+seen = set()
+duplictates = set()
+
+for char in list1:
+    if char in seen:
+         duplictates.add(char)
+
+    else:
+         seen.add(char)
+
+print(duplictates)
+
+from collections import Counter
+
+result = [key for key, value in Counter(list1).items() if value > 1]
+print(result)

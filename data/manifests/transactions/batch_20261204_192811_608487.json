@@ -1,0 +1,38 @@
+{
+    "batch_id": "20261204_192811_608487",
+    "status": "SUCCESS",
+    "created_at": "2026-12-04T19:28:13.988432+05:30",
+    "order_count_requested": 100,
+    "files": {
+        "orders": {
+            "path": "data/generated/transactions/orders/orders_20261204_192811_608487.csv",
+            "record_count": 100,
+            "size_bytes": 9566,
+            "sha256": "7d66ae62fba05bbc03c4926c17332fcf31b0ba67e00f2448612193db8a01eb91"
+        },
+        "order_items": {
+            "path": "data/generated/transactions/order_items/order_items_20261204_192811_608487.csv",
+            "record_count": 293,
+            "size_bytes": 18463,
+            "sha256": "5f5f948c6b72f310e44291ce6ec799d1f6400744a013a2861df03aa788a4f5f9"
+        },
+        "invoices": {
+            "path": "data/generated/transactions/invoices/invoices_20261204_192811_608487.csv",
+            "record_count": 139,
+            "size_bytes": 16594,
+            "sha256": "819c47ca49ef737bf739dea4eb244878c7ea72d65bf4cbddf1a457fde77fcfbe"
+        },
+        "sales": {
+            "path": "data/generated/transactions/sales/sales_20261204_192811_608487.csv",
+            "record_count": 400,
+            "size_bytes": 41679,
+            "sha256": "217cdae7a7cd42dfc6900ae217930e148dbac48901f18dc1c8ecabcbcad3b631"
+        },
+        "reconciled_orders": {
+            "path": "data/generated/transactions/orders_reconciled/orders_reconciled_20261204_192811_608487.csv",
+            "record_count": 100,
+            "size_bytes": 15945,
+            "sha256": "0ba7a3b2d8418a1d7718cd5653f0d4d39cc4e60bda0239ccb6c1dfea98160d8e"
+        }
+    }
+}

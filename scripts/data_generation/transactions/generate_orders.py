@@ -26,7 +26,6 @@ from scripts.common.transaction_config import (
     RANDOM_SEED,
     ORDER_ID_PREFIX,
     TRANSACTION_OUTPUT_DIR,
-    DEFAULT_ORDER_SAMPLE_SIZE,
     ORDER_CANCELLATION_RATE,
     MIN_DELIVERY_DAYS,
     MAX_DELIVERY_DAYS,
@@ -419,21 +418,24 @@ def validate_orders(
 
     return True
 
-def save_orders(orders: list) -> Path:
-    """Save generated orders to a timestamped CSV."""
+def save_orders(
+    orders: list,
+    output_file: Path | None = None
+) -> Path:
+    """Save generated orders and return the exact output path."""
 
-    OUTPUT_DIR.mkdir(
+    if output_file is None:
+        timestamp = datetime.now().strftime(
+            "%Y%m%d_%H%M%S_%f"
+        )
+
+        output_file = (
+            OUTPUT_DIR / f"orders_{timestamp}.csv"
+        )
+
+    output_file.parent.mkdir(
         parents=True,
         exist_ok=True
-    )
-
-    timestamp = datetime.now().strftime(
-        "%Y%m%d_%H%M%S_%f"
-    )
-
-    output_file = (
-        OUTPUT_DIR
-        / f"orders_{timestamp}.csv"
     )
 
     with output_file.open(
@@ -456,7 +458,6 @@ def save_orders(orders: list) -> Path:
 
     return output_file
 
-
 def main():
 
     parser = argparse.ArgumentParser(
@@ -464,10 +465,17 @@ def main():
     )
 
     parser.add_argument(
+        "--output-file",
+        type=Path,
+        default=None,
+        help="Optional explicit output path for the generated orders"
+    )
+
+    parser.add_argument(
         "--limit",
         type=int,
-        default=DEFAULT_ORDER_SAMPLE_SIZE,
-        help="Number of orders to generate."
+        default=TARGET_ORDER_COUNT,
+        help="Number of orders to generate.",
     )
 
     args = parser.parse_args()
@@ -507,6 +515,9 @@ def main():
         str(record["sales_channel_id"]).strip()
         for record in sales_channels
     ]
+
+    if not sales_channel_ids:
+        raise ValueError("No sales channels found in master data.")
 
     transaction_dates = load_transaction_dates(dates)
 
@@ -549,6 +560,8 @@ def main():
         )
 
     # Preallocate by order number so the final CSV remains in order-ID order.
+    # generate_order_record() creates each record; there is no separate
+    # generate_orders() function in this module.
     orders = [None] * args.limit
     generated_count = 0
 
@@ -560,6 +573,8 @@ def main():
         ) = get_active_mappings(
             order_date,
             mappings_by_retailer,
+            # Each date is processed only once, so do not retain all
+            # date-specific active-mapping dictionaries in memory.
             cache={},
         )
 
@@ -583,20 +598,19 @@ def main():
                 )
 
     validate_orders(
-    orders=orders,
-    retailer_ids=retailer_ids,
-    distributor_ids=distributor_ids,
-    sales_channel_ids=set(sales_channel_ids),
-    mappings_by_retailer=mappings_by_retailer,
+        orders=orders,
+        retailer_ids=retailer_ids,
+        distributor_ids=distributor_ids,
+        sales_channel_ids=set(sales_channel_ids),
+        mappings_by_retailer=mappings_by_retailer,
     )
 
-    save_orders(orders)
-
-    logger.info(
-        f"Order generation completed. "
-        f"Records: {len(orders):,}"
+    orders_file = save_orders(
+        orders=orders,
+        output_file=args.output_file,
     )
 
+    logger.info(f"Generated orders file: {orders_file}")
 
 if __name__ == "__main__":
     main()
