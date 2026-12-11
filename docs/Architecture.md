@@ -1,8 +1,8 @@
 1. Source systems - Synthetic data generation
                     Master data (JSON):
-                     Products, Brands, Categories, Subcategories, Geography, Distributors, Retailers, Warehouses, UOM, Sales Channels
+                    Products, Brands, Categories, Customers,Date Dimension,Subcategories, Geography, Distributors, Retailers, Warehouses, UOM, Sales Channels, Distributor Retailer mappings
                     Transactional data (Multiple formats):
-                     Sales (CSV), Orders (CSV), Inventory (Parquet), Shipments (JSON)
+                    Sales (CSV), Orders (CSV), Inventory (Parquet), Shipments (JSON)
                             |
                             |
                             V
