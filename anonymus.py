@@ -1710,20 +1710,137 @@
 
 # ===============================
 
-list1 = [1,2,2,3,3,3,4,4,4,4]
-seen = set()
-duplictates = set()
+# list1 = [1,2,2,3,3,3,4,4,4,4]
+# seen = set()
+# duplictates = set()
 
-for char in list1:
-    if char in seen:
-         duplictates.add(char)
+# for char in list1:
+#     if char in seen:
+#          duplictates.add(char)
 
-    else:
-         seen.add(char)
+#     else:
+#          seen.add(char)
 
-print(duplictates)
+# print(duplictates)
 
-from collections import Counter
+# from collections import Counter
 
-result = [key for key, value in Counter(list1).items() if value > 1]
-print(result)
+# result = [key for key, value in Counter(list1).items() if value > 1]
+# print(result)
+# =======================================================================
+# _dict = { row["customer_id"]: row for row in old_data}
+# new_dict = { row["customer_id"]: row for row in new_data}
+
+# for cid in old_ids & new_ids:
+#     old_record = old_dict[cid]
+#     new_record = new_dictt[cid]
+
+#     changes = {}
+
+#     for key in old_record:
+#         if key == "customer_id":
+#             cont
+# oldinue
+
+#         if old_record[key] != new_record.get(key):
+
+#             changes[key] = {
+#                 "old_record" : old_record[key],
+#                 "new_record" : new_record[key]
+#             }
+
+#      if changes:
+#         modified.append({
+#             "customer_id" : cid,
+#             "changes" : changes
+#         })
+
+#      else: 
+#         unchanged.append(new_record)
+# ===========================================
+# Send GET request
+
+# import requests
+
+# response = requests.get(url = 'https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&hourly=temperature_2m', 
+#                         timeout= 2)
+# response.raise_for_status()
+# print(response.status_code)
+# data = response.json()
+# print(data)
+
+# import requests
+
+# url = "https://api.open-meteo.com/v1/forecast"
+
+# params = {
+#     "latitude": 52.52,
+#     "longitude" : 13.41,
+#     "hourly" : "temperature_2m"
+# }
+
+# try :
+
+#     response = requests.get(url = url,
+#                             params= params,
+#                             timeout= 10)
+
+#     response.raise_for_status()
+#     print(response.status_code)
+
+#     data = response.json()
+
+#     print(data)
+
+# except requests.exceptions.Timeout:
+#     print("Request timed out.")
+
+# except requests.exceptions.HTTPError as e:
+#     print(f"HTTP error: {e}")
+
+# except requests.exceptions.RequestException as e:
+#     print(f"Request failed: {e}")
+
+# except ValueError as e:
+#     print(f"Invalid JSON response: {e}")
+
+
+# ==================================
+# Send POST request
+
+import requests
+
+url = ""
+
+payload = {
+    "title" : "Data Engineering",
+    "body" : "learning how to use POST request with server or api",
+    "userId": 1
+}
+
+response = requests.post(
+    url = url,
+    json= payload,
+    timeout= 10
+)
+
+response.raise_for_status()
+
+print(response.status_code)
+
+data = response.json()
+print(data)
+# =================================
+# Send PUT request
+# Send DELETE request
+# Authenticate using API key
+# Authenticate using OAuth
+# Handle API pagination
+# Handle rate limiting
+# Retry failed API request
+# Parse JSON response
+# Upload file using API
+# Download file using API
+# Handle timeout
+# Validate API response
+# Build reusable API client
