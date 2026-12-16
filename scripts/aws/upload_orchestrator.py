@@ -831,6 +831,5 @@ def main():
         logger.exception("Combined S3 upload failed.")
         raise
 
-
 if __name__ == "__main__":
     main()

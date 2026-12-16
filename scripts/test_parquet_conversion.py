@@ -1,4 +1,3 @@
-
 import pandas as pd
 from pathlib import Path
 
@@ -38,3 +37,4 @@ assert len(df) == len(parquet_df), "Record count mismatch!"
 assert list(df.columns) == list(parquet_df.columns), "Column mismatch!"
 
 print("Parquet validation successful.")
+

@@ -1808,39 +1808,192 @@
 # ==================================
 # Send POST request
 
-import requests
+# import requests
 
-url = ""
+# url = ""
 
-payload = {
-    "title" : "Data Engineering",
-    "body" : "learning how to use POST request with server or api",
-    "userId": 1
-}
+# payload = {
+#     "title" : "Data Engineering",
+#     "body" : "learning how to use POST request with server or api",
+#     "userId": 1
+# }
 
-response = requests.post(
-    url = url,
-    json= payload,
-    timeout= 10
-)
+# response = requests.post(
+#     url = url,
+#     json= payload,
+#     timeout= 10
+# )
+# response.raise_for_status()
 
-response.raise_for_status()
+# print(response.status_code)
 
-print(response.status_code)
-
-data = response.json()
-print(data)
+# data = response.json()
+# print(data)
 # =================================
-# Send PUT request
-# Send DELETE request
+# Send delete request
+
+# import requests
+
+# url = ""
+
+# payload = {
+#     "name": "data engineering",
+#     "course" : "working on create post method",
+#     "userId" : 1,
+#     "id": 101
+# }
+
+
+# response = requests.delete(
+#     url= url,
+#     json= payload,
+#     timeout= 10
+
+# )
+
+# response.raise_for_status()
+
+# print(response.status_code)
+# =================================
 # Authenticate using API key
+# import os
+# import requests
+
+# api_key = os.getenv("")
+
+# url = ""
+
+# headers = {
+#     "x-api-key" : api_key
+# }
+
+# response = requests.get(
+
+#     url = url,
+#     headers = headers,
+#     timeout = 10
+
+# )
+
+# response.raise_for_status()
+# print(response.status_code)
+
+# print(response.json())
+# =================================
 # Authenticate using OAuth
+
+# import requests
+# import os
+
+# tocken_url = "http://api.example.com/oauth/tocken"
+
+# client_id = os.getenv("CLIENT_ID")
+# client_secret = os.getenv("CLIENT_SECRET")
+
+# response = requests.get(
+#             url = tocken_url,
+#             data = {
+#                 "grant_type" : "client_credentials"
+#             },
+#             auth= (client_id, client_secret),
+#             timeout = 10
+#             )
+
+# response.raise_for_status()
+# tocken_data = response.json()
+
+# access_tocken = tocken_data["access_tocken"]
+# headers = {
+#     "Authorization" : f"Bearer {access_tocken}"
+# }
+
+# api_url = "https://api.example.com/sales"
+
+# headers = {
+#     "Authorization": f"Bearer {access_token}"
+# }
+
+# response = requests.get(
+#     api_url,
+#     headers=headers,
+#     timeout=10
+# )
+
+# response.raise_for_status()
+
+# sales_data = response.json()
+
+# print(sales_data)
+
+# =================================
 # Handle API pagination
+
+# import requests
+# url = "https://api.open-meteo.com/v1/forecast"
+
+# all_records = []
+# page = 1
+# limit = 1000
+
+# while True:
+
+#     params = {
+#         "page" : page,
+#         "limit": limit
+#     }
+
+#     response = requests.get(
+#         url = url,
+#         params = params,
+#         timeout= 30
+#     )
+
+#     response.raise_for_Status()
+
+#     data = response.json()
+
+#     records = data["data"]
+
+#     if not records:
+#         break
+
+#     print(f"page{page}: records{len(records)}")
+# =================================
 # Handle rate limiting
+
+import requests
+import time
+
+url = "url"
+
+while True:
+
+    response = requests.get(url, timeout = 30)
+
+    if response.status_code == 429:
+        time.sleep(10)
+        continue
+
+    response.raise_for_status()
+    data = response.json()
+
+    break
+# ================================
 # Retry failed API request
+
+while True:
+
+    response = requests.get(url= url,
+                            timeout = 30,
+                            retries = 3)
+
+    
+# ================================
 # Parse JSON response
 # Upload file using API
 # Download file using API
 # Handle timeout
 # Validate API response
 # Build reusable API client
+
+

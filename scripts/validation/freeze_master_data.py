@@ -22,7 +22,6 @@ from scripts.validation.validate_all_master_data import (
     MasterDataValidator,
 )
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 MANIFEST_FILE = (
@@ -30,7 +29,6 @@ MANIFEST_FILE = (
     / MASTER_DATA_DIR
     / "master_freeze_manifest.json"
 )
-
 
 def calculate_sha256(file_path, chunk_size=1024 * 1024):
     """Calculate SHA-256 without loading the entire file into memory."""

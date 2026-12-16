@@ -1,11 +1,4 @@
 
-"""
-Generate product-level tax configuration.
-
-Run:
-python -m scripts.data_generation.transactions.generate_product_tax_config
-"""
-
 import json
 
 from pathlib import Path
