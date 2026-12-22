@@ -1,11 +1,15 @@
 
 import json
+import shutil
 
 from pathlib import Path
 from datetime import date
 
 from scripts.common.file_utils import PROJECT_ROOT
+
 from scripts.common.tax_config import (
+    HISTORICAL_TAX_START_DATE,
+    HISTORICAL_TAX_END_DATE,
     TAX_EFFECTIVE_START_DATE,
     TAX_EFFECTIVE_END_DATE,
     CATEGORY_TAX_RATE,
@@ -25,6 +29,8 @@ from scripts.common.logger import logger
 OUTPUT_FILE = (
     PROJECT_ROOT / "data" / "config" / "product_tax_rates.json"
 )
+
+BACKUP_FILE = OUTPUT_FILE.with_suffix(".json.bak")
 
 
 def load_master_data(dataset_name: str) -> list:
@@ -52,22 +58,69 @@ def load_master_data(dataset_name: str) -> list:
     return records
 
 
-def generate_product_tax_config(
+def load_existing_tax_config() -> list:
+    """Load the existing approved synthetic tax configuration."""
+
+    if not OUTPUT_FILE.exists():
+        raise FileNotFoundError(
+            f"Existing tax configuration not found: {OUTPUT_FILE}"
+        )
+
+    with OUTPUT_FILE.open("r", encoding="utf-8") as file:
+        records = json.load(file)
+
+    if not isinstance(records, list) or not records:
+        raise ValueError(
+            "Existing tax configuration is invalid or empty."
+        )
+
+    logger.info(
+        f"Existing tax records loaded: {len(records)}"
+    )
+
+    return records
+
+
+def generate_historical_tax_config(
     products: list,
-    subcategories: list
+    subcategories: list,
+    existing_records: list,
 ) -> list:
-    """Generate one effective tax configuration per product."""
+    """Generate historical synthetic tax records for 2025."""
 
     subcategory_category_map = {
         record["subcategory_id"]: record["category_id"]
         for record in subcategories
     }
 
-    tax_records = []
+    existing_product_map = {
+        record["product_id"]: record
+        for record in existing_records
+    }
 
-    for tax_rate_id, product in enumerate(products, start=1):
+    if len(existing_product_map) != len(existing_records):
+        raise ValueError(
+            "Existing configuration contains duplicate product records."
+        )
+
+    historical_records = []
+
+    next_tax_rate_id = max(
+        record["tax_rate_id"]
+        for record in existing_records
+    ) + 1
+
+    for product in products:
 
         product_id = product["product_id"]
+
+        existing_record = existing_product_map.get(product_id)
+
+        if existing_record is None:
+            raise ValueError(
+                f"Existing tax configuration missing product: {product_id}"
+            )
+
         subcategory_id = product["subcategory_id"]
 
         category_id = subcategory_category_map.get(
@@ -79,37 +132,41 @@ def generate_product_tax_config(
                 f"Category not found for product {product_id}"
             )
 
-        tax_rate = CATEGORY_TAX_RATE.get(category_id)
-
-        if tax_rate is None:
+        if (
+            existing_record["category_id"] != category_id
+            or existing_record["tax_rate_pct"]
+            != CATEGORY_TAX_RATE.get(category_id)
+        ):
             raise ValueError(
-                f"Tax rate not configured for category {category_id}"
+                f"Existing tax configuration mismatch for product {product_id}"
             )
 
-        tax_record = {
-            "tax_rate_id": tax_rate_id,
+        historical_record = {
+            "tax_rate_id": next_tax_rate_id,
             "product_id": product_id,
             "category_id": category_id,
-            "tax_rate_pct": tax_rate,
+            "tax_rate_pct": existing_record["tax_rate_pct"],
             "effective_start_date": (
-                TAX_EFFECTIVE_START_DATE.isoformat()
+                HISTORICAL_TAX_START_DATE.isoformat()
             ),
             "effective_end_date": (
-                TAX_EFFECTIVE_END_DATE.isoformat()
+                HISTORICAL_TAX_END_DATE.isoformat()
             ),
             "tax_source": TAX_SOURCE,
         }
 
-        tax_records.append(tax_record)
+        historical_records.append(historical_record)
 
-    return tax_records
+        next_tax_rate_id += 1
+
+    return historical_records
 
 
 def validate_product_tax_config(
     tax_records: list,
-    products: list
+    products: list,
 ) -> bool:
-    """Validate product tax configuration."""
+    """Validate tax records, product coverage and effective periods."""
 
     errors = []
 
@@ -124,24 +181,26 @@ def validate_product_tax_config(
     ]
 
     seen_tax_ids = set()
-    seen_products = set()
+    product_periods = {}
+
+    expected_product_ids = {
+        product["product_id"]
+        for product in products
+    }
 
     for index, record in enumerate(tax_records):
 
-        # Required fields
-        for field in required_fields:
-            if field not in record or record[field] is None:
-                errors.append(
-                    f"Record {index}: Missing field {field}"
-                )
+        missing_fields = [
+            field for field in required_fields
+            if field not in record or record[field] is None
+        ]
 
-        if any(
-            field not in record or record[field] is None
-            for field in required_fields
-        ):
+        if missing_fields:
+            errors.append(
+                f"Record {index}: Missing fields {missing_fields}"
+            )
             continue
 
-        # Unique tax ID
         tax_id = record["tax_rate_id"]
 
         if tax_id in seen_tax_ids:
@@ -151,30 +210,20 @@ def validate_product_tax_config(
 
         seen_tax_ids.add(tax_id)
 
-        # One configuration per product in this initial version
         product_id = record["product_id"]
 
-        if product_id in seen_products:
-            errors.append(
-                f"Duplicate tax configuration for product {product_id}"
-            )
-
-        seen_products.add(product_id)
-
-        # Validate tax rate
-        tax_rate = record["tax_rate_pct"]
-
-        if (
-            isinstance(tax_rate, bool)
-            or not isinstance(tax_rate, (int, float))
-            or not MIN_TAX_RATE <= tax_rate <= MAX_TAX_RATE
-        ):
-            errors.append(
-                f"Invalid tax rate for product {product_id}"
-            )
-
-        # Validate effective dates
         try:
+            tax_rate = record["tax_rate_pct"]
+
+            if (
+                isinstance(tax_rate, bool)
+                or not isinstance(tax_rate, (int, float))
+                or not MIN_TAX_RATE <= tax_rate <= MAX_TAX_RATE
+            ):
+                errors.append(
+                    f"Invalid tax rate for product {product_id}"
+                )
+
             start_date = date.fromisoformat(
                 record["effective_start_date"]
             )
@@ -188,29 +237,48 @@ def validate_product_tax_config(
                     f"Invalid effective dates for product {product_id}"
                 )
 
+            product_periods.setdefault(
+                product_id, []
+            ).append((start_date, end_date))
+
         except (ValueError, TypeError):
             errors.append(
-                f"Invalid date format for product {product_id}"
+                f"Invalid rate or date for product {product_id}"
             )
 
-    # Validate product coverage
-    expected_product_ids = {
-        product["product_id"]
-        for product in products
-    }
+    actual_product_ids = set(product_periods)
 
-    missing_products = expected_product_ids - seen_products
-    unexpected_products = seen_products - expected_product_ids
+    missing_products = expected_product_ids - actual_product_ids
+    unexpected_products = actual_product_ids - expected_product_ids
 
     if missing_products:
         errors.append(
-            f"Missing tax configurations: {len(missing_products)} products"
+            f"Missing product configurations: {len(missing_products)}"
         )
 
     if unexpected_products:
         errors.append(
             f"Unknown product references: {len(unexpected_products)}"
         )
+
+    for product_id, periods in product_periods.items():
+
+        if len(periods) != 2:
+            errors.append(
+                f"Product {product_id}: Expected 2 tax periods, "
+                f"found {len(periods)}"
+            )
+            continue
+
+        periods.sort(key=lambda period: period[0])
+
+        first_period = periods[0]
+        second_period = periods[1]
+
+        if first_period[1] >= second_period[0]:
+            errors.append(
+                f"Overlapping tax periods for product {product_id}"
+            )
 
     if errors:
         for error in errors:
@@ -228,12 +296,22 @@ def validate_product_tax_config(
 
 
 def save_tax_config(records: list) -> None:
-    """Save tax configuration as JSON."""
+    """Back up existing configuration and save validated records."""
 
     OUTPUT_FILE.parent.mkdir(
         parents=True,
         exist_ok=True
     )
+
+    if OUTPUT_FILE.exists():
+        shutil.copy2(
+            OUTPUT_FILE,
+            BACKUP_FILE
+        )
+
+        logger.info(
+            f"Existing configuration backed up: {BACKUP_FILE}"
+        )
 
     with OUTPUT_FILE.open("w", encoding="utf-8") as file:
         json.dump(
@@ -250,33 +328,50 @@ def save_tax_config(records: list) -> None:
 
 def main():
 
-    logger.info("Product tax configuration started.")
+    logger.info(
+        "Historical product tax configuration generation started."
+    )
 
     products = load_master_data("products")
     subcategories = load_master_data("subcategories")
+
+    existing_records = load_existing_tax_config()
 
     logger.info(
         f"Loaded products: {len(products)}"
     )
 
-    tax_records = generate_product_tax_config(
+    historical_records = generate_historical_tax_config(
         products,
-        subcategories
+        subcategories,
+        existing_records,
+    )
+
+    combined_records = (
+        existing_records + historical_records
     )
 
     validate_product_tax_config(
-        tax_records,
-        products
+        combined_records,
+        products,
     )
 
-    save_tax_config(tax_records)
+    save_tax_config(combined_records)
 
     logger.info(
-        f"Generated tax records: {len(tax_records)}"
+        f"Existing records preserved: {len(existing_records)}"
     )
 
     logger.info(
-        "Product tax configuration completed successfully."
+        f"Historical records generated: {len(historical_records)}"
+    )
+
+    logger.info(
+        f"Total tax records: {len(combined_records)}"
+    )
+
+    logger.info(
+        "Historical product tax configuration completed successfully."
     )
 
 

@@ -71,8 +71,6 @@ MAX_PRODUCTS_PER_ORDER = 5
 # Financial rounding precision
 CURRENCY_DECIMAL_PLACES = 2
 
-
-
 # --------------------------------------------------
 # ORDER GENERATION
 # --------------------------------------------------

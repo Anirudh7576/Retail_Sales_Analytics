@@ -1961,39 +1961,125 @@
 # =================================
 # Handle rate limiting
 
-import requests
-import time
+# import requests
+# import time
 
-url = "url"
+# url = "url"
 
-while True:
+# while True:
 
-    response = requests.get(url, timeout = 30)
+#     response = requests.get(url, timeout = 30)
 
-    if response.status_code == 429:
-        time.sleep(10)
-        continue
+#     if response.status_code == 429:
+#         time.sleep(10)
+#         continue
 
-    response.raise_for_status()
-    data = response.json()
+#     response.raise_for_status()
+#     data = response.json()
 
-    break
-# ================================
-# Retry failed API request
+#     break
+# # ================================
+# # Retry failed API request
 
-while True:
+# while True:
 
-    response = requests.get(url= url,
-                            timeout = 30,
-                            retries = 3)
+#     response = requests.get(url= url,
+#                             timeout = 30,
+#                             retries = 3)
 
     
-# ================================
-# Parse JSON response
+# # ================================
+# # Parse JSON response
+
+# import requests
+# import json
+
+# response = requests.get(url, timeout= 30)
+
+# response.raise_for_status()
+# response.status_code
+
+# data = response.json
+
+# ===============================
 # Upload file using API
+# ===============================
 # Download file using API
 # Handle timeout
 # Validate API response
 # Build reusable API client
+
+# ====================================
+
+# import json
+# from pathlib import Path
+
+# config_dir = Path("data/config")
+
+# backup_file = config_dir / "product_tax_rates.json.bak"
+# current_file = config_dir / "product_tax_rates.json"
+
+# with backup_file.open("r", encoding="utf-8") as file:
+#     original_records = json.load(file)
+
+# with current_file.open("r", encoding="utf-8") as file:
+#     current_records = json.load(file)
+
+# preserved_records = current_records[:len(original_records)]
+
+# print("Original records:", len(original_records))
+# print("Current records:", len(current_records))
+# print("Preserved records:", len(preserved_records))
+
+# if original_records == preserved_records:
+#     print("PASS: Original records preserved exactly.")
+# else:
+#     print("FAIL: Original records have changed.")
+
+#     for index, (old, new) in enumerate(
+#         zip(original_records, preserved_records)
+#     ):
+#         if old != new:
+#             print(f"First mismatch at record {index}")
+#             print("Original:", old)
+#             print("Current:", new)
+#             break
+
+# =======================================
+import json
+from pathlib import Path
+
+source_file = Path("data/config/product_tax_rates.json")
+
+output_file = Path(
+    "data/config/product_tax_rates/historical_2025.json"
+)
+
+with source_file.open("r", encoding="utf-8") as file:
+    records = json.load(file)
+
+historical_records = [
+    record
+    for record in records
+    if record["effective_start_date"] == "2025-01-01"
+    and record["effective_end_date"] == "2025-12-31"
+]
+
+if len(historical_records) != 525:
+    raise ValueError(
+        f"Expected 525 historical records, found {len(historical_records)}"
+    )
+
+if len({r["product_id"] for r in historical_records}) != 525:
+    raise ValueError("Duplicate product IDs found.")
+
+output_file.parent.mkdir(parents=True, exist_ok=True)
+
+with output_file.open("w", encoding="utf-8") as file:
+    json.dump(historical_records, file, indent=4)
+
+print("Historical configuration created successfully.")
+print(f"Records: {len(historical_records)}")
+print(f"Output: {output_file}")
 
 

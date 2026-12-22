@@ -1,0 +1,4727 @@
+[
+    {
+        "tax_rate_id": 526,
+        "product_id": 1,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 527,
+        "product_id": 2,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 528,
+        "product_id": 3,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 529,
+        "product_id": 4,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 530,
+        "product_id": 5,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 531,
+        "product_id": 6,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 532,
+        "product_id": 7,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 533,
+        "product_id": 8,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 534,
+        "product_id": 9,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 535,
+        "product_id": 10,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 536,
+        "product_id": 11,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 537,
+        "product_id": 12,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 538,
+        "product_id": 13,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 539,
+        "product_id": 14,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 540,
+        "product_id": 15,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 541,
+        "product_id": 16,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 542,
+        "product_id": 17,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 543,
+        "product_id": 18,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 544,
+        "product_id": 19,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 545,
+        "product_id": 20,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 546,
+        "product_id": 21,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 547,
+        "product_id": 22,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 548,
+        "product_id": 23,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 549,
+        "product_id": 24,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 550,
+        "product_id": 25,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 551,
+        "product_id": 26,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 552,
+        "product_id": 27,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 553,
+        "product_id": 28,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 554,
+        "product_id": 29,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 555,
+        "product_id": 30,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 556,
+        "product_id": 31,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 557,
+        "product_id": 32,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 558,
+        "product_id": 33,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 559,
+        "product_id": 34,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 560,
+        "product_id": 35,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 561,
+        "product_id": 36,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 562,
+        "product_id": 37,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 563,
+        "product_id": 38,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 564,
+        "product_id": 39,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 565,
+        "product_id": 40,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 566,
+        "product_id": 41,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 567,
+        "product_id": 42,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 568,
+        "product_id": 43,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 569,
+        "product_id": 44,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 570,
+        "product_id": 45,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 571,
+        "product_id": 46,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 572,
+        "product_id": 47,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 573,
+        "product_id": 48,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 574,
+        "product_id": 49,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 575,
+        "product_id": 50,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 576,
+        "product_id": 51,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 577,
+        "product_id": 52,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 578,
+        "product_id": 53,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 579,
+        "product_id": 54,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 580,
+        "product_id": 55,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 581,
+        "product_id": 56,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 582,
+        "product_id": 57,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 583,
+        "product_id": 58,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 584,
+        "product_id": 59,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 585,
+        "product_id": 60,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 586,
+        "product_id": 61,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 587,
+        "product_id": 62,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 588,
+        "product_id": 63,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 589,
+        "product_id": 64,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 590,
+        "product_id": 65,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 591,
+        "product_id": 66,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 592,
+        "product_id": 67,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 593,
+        "product_id": 68,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 594,
+        "product_id": 69,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 595,
+        "product_id": 70,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 596,
+        "product_id": 71,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 597,
+        "product_id": 72,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 598,
+        "product_id": 73,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 599,
+        "product_id": 74,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 600,
+        "product_id": 75,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 601,
+        "product_id": 76,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 602,
+        "product_id": 77,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 603,
+        "product_id": 78,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 604,
+        "product_id": 79,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 605,
+        "product_id": 80,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 606,
+        "product_id": 81,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 607,
+        "product_id": 82,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 608,
+        "product_id": 83,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 609,
+        "product_id": 84,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 610,
+        "product_id": 85,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 611,
+        "product_id": 86,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 612,
+        "product_id": 87,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 613,
+        "product_id": 88,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 614,
+        "product_id": 89,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 615,
+        "product_id": 90,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 616,
+        "product_id": 91,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 617,
+        "product_id": 92,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 618,
+        "product_id": 93,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 619,
+        "product_id": 94,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 620,
+        "product_id": 95,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 621,
+        "product_id": 96,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 622,
+        "product_id": 97,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 623,
+        "product_id": 98,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 624,
+        "product_id": 99,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 625,
+        "product_id": 100,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 626,
+        "product_id": 101,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 627,
+        "product_id": 102,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 628,
+        "product_id": 103,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 629,
+        "product_id": 104,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 630,
+        "product_id": 105,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 631,
+        "product_id": 106,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 632,
+        "product_id": 107,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 633,
+        "product_id": 108,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 634,
+        "product_id": 109,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 635,
+        "product_id": 110,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 636,
+        "product_id": 111,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 637,
+        "product_id": 112,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 638,
+        "product_id": 113,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 639,
+        "product_id": 114,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 640,
+        "product_id": 115,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 641,
+        "product_id": 116,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 642,
+        "product_id": 117,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 643,
+        "product_id": 118,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 644,
+        "product_id": 119,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 645,
+        "product_id": 120,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 646,
+        "product_id": 121,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 647,
+        "product_id": 122,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 648,
+        "product_id": 123,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 649,
+        "product_id": 124,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 650,
+        "product_id": 125,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 651,
+        "product_id": 126,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 652,
+        "product_id": 127,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 653,
+        "product_id": 128,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 654,
+        "product_id": 129,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 655,
+        "product_id": 130,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 656,
+        "product_id": 131,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 657,
+        "product_id": 132,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 658,
+        "product_id": 133,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 659,
+        "product_id": 134,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 660,
+        "product_id": 135,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 661,
+        "product_id": 136,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 662,
+        "product_id": 137,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 663,
+        "product_id": 138,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 664,
+        "product_id": 139,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 665,
+        "product_id": 140,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 666,
+        "product_id": 141,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 667,
+        "product_id": 142,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 668,
+        "product_id": 143,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 669,
+        "product_id": 144,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 670,
+        "product_id": 145,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 671,
+        "product_id": 146,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 672,
+        "product_id": 147,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 673,
+        "product_id": 148,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 674,
+        "product_id": 149,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 675,
+        "product_id": 150,
+        "category_id": 1,
+        "tax_rate_pct": 5.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 676,
+        "product_id": 151,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 677,
+        "product_id": 152,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 678,
+        "product_id": 153,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 679,
+        "product_id": 154,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 680,
+        "product_id": 155,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 681,
+        "product_id": 156,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 682,
+        "product_id": 157,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 683,
+        "product_id": 158,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 684,
+        "product_id": 159,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 685,
+        "product_id": 160,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 686,
+        "product_id": 161,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 687,
+        "product_id": 162,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 688,
+        "product_id": 163,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 689,
+        "product_id": 164,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 690,
+        "product_id": 165,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 691,
+        "product_id": 166,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 692,
+        "product_id": 167,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 693,
+        "product_id": 168,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 694,
+        "product_id": 169,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 695,
+        "product_id": 170,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 696,
+        "product_id": 171,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 697,
+        "product_id": 172,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 698,
+        "product_id": 173,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 699,
+        "product_id": 174,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 700,
+        "product_id": 175,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 701,
+        "product_id": 176,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 702,
+        "product_id": 177,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 703,
+        "product_id": 178,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 704,
+        "product_id": 179,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 705,
+        "product_id": 180,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 706,
+        "product_id": 181,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 707,
+        "product_id": 182,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 708,
+        "product_id": 183,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 709,
+        "product_id": 184,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 710,
+        "product_id": 185,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 711,
+        "product_id": 186,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 712,
+        "product_id": 187,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 713,
+        "product_id": 188,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 714,
+        "product_id": 189,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 715,
+        "product_id": 190,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 716,
+        "product_id": 191,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 717,
+        "product_id": 192,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 718,
+        "product_id": 193,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 719,
+        "product_id": 194,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 720,
+        "product_id": 195,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 721,
+        "product_id": 196,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 722,
+        "product_id": 197,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 723,
+        "product_id": 198,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 724,
+        "product_id": 199,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 725,
+        "product_id": 200,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 726,
+        "product_id": 201,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 727,
+        "product_id": 202,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 728,
+        "product_id": 203,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 729,
+        "product_id": 204,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 730,
+        "product_id": 205,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 731,
+        "product_id": 206,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 732,
+        "product_id": 207,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 733,
+        "product_id": 208,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 734,
+        "product_id": 209,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 735,
+        "product_id": 210,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 736,
+        "product_id": 211,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 737,
+        "product_id": 212,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 738,
+        "product_id": 213,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 739,
+        "product_id": 214,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 740,
+        "product_id": 215,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 741,
+        "product_id": 216,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 742,
+        "product_id": 217,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 743,
+        "product_id": 218,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 744,
+        "product_id": 219,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 745,
+        "product_id": 220,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 746,
+        "product_id": 221,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 747,
+        "product_id": 222,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 748,
+        "product_id": 223,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 749,
+        "product_id": 224,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 750,
+        "product_id": 225,
+        "category_id": 2,
+        "tax_rate_pct": 12.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 751,
+        "product_id": 226,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 752,
+        "product_id": 227,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 753,
+        "product_id": 228,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 754,
+        "product_id": 229,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 755,
+        "product_id": 230,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 756,
+        "product_id": 231,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 757,
+        "product_id": 232,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 758,
+        "product_id": 233,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 759,
+        "product_id": 234,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 760,
+        "product_id": 235,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 761,
+        "product_id": 236,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 762,
+        "product_id": 237,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 763,
+        "product_id": 238,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 764,
+        "product_id": 239,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 765,
+        "product_id": 240,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 766,
+        "product_id": 241,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 767,
+        "product_id": 242,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 768,
+        "product_id": 243,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 769,
+        "product_id": 244,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 770,
+        "product_id": 245,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 771,
+        "product_id": 246,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 772,
+        "product_id": 247,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 773,
+        "product_id": 248,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 774,
+        "product_id": 249,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 775,
+        "product_id": 250,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 776,
+        "product_id": 251,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 777,
+        "product_id": 252,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 778,
+        "product_id": 253,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 779,
+        "product_id": 254,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 780,
+        "product_id": 255,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 781,
+        "product_id": 256,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 782,
+        "product_id": 257,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 783,
+        "product_id": 258,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 784,
+        "product_id": 259,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 785,
+        "product_id": 260,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 786,
+        "product_id": 261,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 787,
+        "product_id": 262,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 788,
+        "product_id": 263,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 789,
+        "product_id": 264,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 790,
+        "product_id": 265,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 791,
+        "product_id": 266,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 792,
+        "product_id": 267,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 793,
+        "product_id": 268,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 794,
+        "product_id": 269,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 795,
+        "product_id": 270,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 796,
+        "product_id": 271,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 797,
+        "product_id": 272,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 798,
+        "product_id": 273,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 799,
+        "product_id": 274,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 800,
+        "product_id": 275,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 801,
+        "product_id": 276,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 802,
+        "product_id": 277,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 803,
+        "product_id": 278,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 804,
+        "product_id": 279,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 805,
+        "product_id": 280,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 806,
+        "product_id": 281,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 807,
+        "product_id": 282,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 808,
+        "product_id": 283,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 809,
+        "product_id": 284,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 810,
+        "product_id": 285,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 811,
+        "product_id": 286,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 812,
+        "product_id": 287,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 813,
+        "product_id": 288,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 814,
+        "product_id": 289,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 815,
+        "product_id": 290,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 816,
+        "product_id": 291,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 817,
+        "product_id": 292,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 818,
+        "product_id": 293,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 819,
+        "product_id": 294,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 820,
+        "product_id": 295,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 821,
+        "product_id": 296,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 822,
+        "product_id": 297,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 823,
+        "product_id": 298,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 824,
+        "product_id": 299,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 825,
+        "product_id": 300,
+        "category_id": 3,
+        "tax_rate_pct": 18.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 826,
+        "product_id": 301,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 827,
+        "product_id": 302,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 828,
+        "product_id": 303,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 829,
+        "product_id": 304,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 830,
+        "product_id": 305,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 831,
+        "product_id": 306,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 832,
+        "product_id": 307,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 833,
+        "product_id": 308,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 834,
+        "product_id": 309,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 835,
+        "product_id": 310,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 836,
+        "product_id": 311,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 837,
+        "product_id": 312,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 838,
+        "product_id": 313,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 839,
+        "product_id": 314,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 840,
+        "product_id": 315,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 841,
+        "product_id": 316,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 842,
+        "product_id": 317,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 843,
+        "product_id": 318,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 844,
+        "product_id": 319,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 845,
+        "product_id": 320,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 846,
+        "product_id": 321,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 847,
+        "product_id": 322,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 848,
+        "product_id": 323,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 849,
+        "product_id": 324,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 850,
+        "product_id": 325,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 851,
+        "product_id": 326,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 852,
+        "product_id": 327,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 853,
+        "product_id": 328,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 854,
+        "product_id": 329,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 855,
+        "product_id": 330,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 856,
+        "product_id": 331,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 857,
+        "product_id": 332,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 858,
+        "product_id": 333,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 859,
+        "product_id": 334,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 860,
+        "product_id": 335,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 861,
+        "product_id": 336,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 862,
+        "product_id": 337,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 863,
+        "product_id": 338,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 864,
+        "product_id": 339,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 865,
+        "product_id": 340,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 866,
+        "product_id": 341,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 867,
+        "product_id": 342,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 868,
+        "product_id": 343,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 869,
+        "product_id": 344,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 870,
+        "product_id": 345,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 871,
+        "product_id": 346,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 872,
+        "product_id": 347,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 873,
+        "product_id": 348,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 874,
+        "product_id": 349,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 875,
+        "product_id": 350,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 876,
+        "product_id": 351,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 877,
+        "product_id": 352,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 878,
+        "product_id": 353,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 879,
+        "product_id": 354,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 880,
+        "product_id": 355,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 881,
+        "product_id": 356,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 882,
+        "product_id": 357,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 883,
+        "product_id": 358,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 884,
+        "product_id": 359,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 885,
+        "product_id": 360,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 886,
+        "product_id": 361,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 887,
+        "product_id": 362,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 888,
+        "product_id": 363,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 889,
+        "product_id": 364,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 890,
+        "product_id": 365,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 891,
+        "product_id": 366,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 892,
+        "product_id": 367,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 893,
+        "product_id": 368,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 894,
+        "product_id": 369,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 895,
+        "product_id": 370,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 896,
+        "product_id": 371,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 897,
+        "product_id": 372,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 898,
+        "product_id": 373,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 899,
+        "product_id": 374,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 900,
+        "product_id": 375,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 901,
+        "product_id": 376,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 902,
+        "product_id": 377,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 903,
+        "product_id": 378,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 904,
+        "product_id": 379,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 905,
+        "product_id": 380,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 906,
+        "product_id": 381,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 907,
+        "product_id": 382,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 908,
+        "product_id": 383,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 909,
+        "product_id": 384,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 910,
+        "product_id": 385,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 911,
+        "product_id": 386,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 912,
+        "product_id": 387,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 913,
+        "product_id": 388,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 914,
+        "product_id": 389,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 915,
+        "product_id": 390,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 916,
+        "product_id": 391,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 917,
+        "product_id": 392,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 918,
+        "product_id": 393,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 919,
+        "product_id": 394,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 920,
+        "product_id": 395,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 921,
+        "product_id": 396,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 922,
+        "product_id": 397,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 923,
+        "product_id": 398,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 924,
+        "product_id": 399,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 925,
+        "product_id": 400,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 926,
+        "product_id": 401,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 927,
+        "product_id": 402,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 928,
+        "product_id": 403,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 929,
+        "product_id": 404,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 930,
+        "product_id": 405,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 931,
+        "product_id": 406,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 932,
+        "product_id": 407,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 933,
+        "product_id": 408,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 934,
+        "product_id": 409,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 935,
+        "product_id": 410,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 936,
+        "product_id": 411,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 937,
+        "product_id": 412,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 938,
+        "product_id": 413,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 939,
+        "product_id": 414,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 940,
+        "product_id": 415,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 941,
+        "product_id": 416,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 942,
+        "product_id": 417,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 943,
+        "product_id": 418,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 944,
+        "product_id": 419,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 945,
+        "product_id": 420,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 946,
+        "product_id": 421,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 947,
+        "product_id": 422,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 948,
+        "product_id": 423,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 949,
+        "product_id": 424,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 950,
+        "product_id": 425,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 951,
+        "product_id": 426,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 952,
+        "product_id": 427,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 953,
+        "product_id": 428,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 954,
+        "product_id": 429,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 955,
+        "product_id": 430,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 956,
+        "product_id": 431,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 957,
+        "product_id": 432,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 958,
+        "product_id": 433,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 959,
+        "product_id": 434,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 960,
+        "product_id": 435,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 961,
+        "product_id": 436,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 962,
+        "product_id": 437,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 963,
+        "product_id": 438,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 964,
+        "product_id": 439,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 965,
+        "product_id": 440,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 966,
+        "product_id": 441,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 967,
+        "product_id": 442,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 968,
+        "product_id": 443,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 969,
+        "product_id": 444,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 970,
+        "product_id": 445,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 971,
+        "product_id": 446,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 972,
+        "product_id": 447,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 973,
+        "product_id": 448,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 974,
+        "product_id": 449,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 975,
+        "product_id": 450,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 976,
+        "product_id": 451,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 977,
+        "product_id": 452,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 978,
+        "product_id": 453,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 979,
+        "product_id": 454,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 980,
+        "product_id": 455,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 981,
+        "product_id": 456,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 982,
+        "product_id": 457,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 983,
+        "product_id": 458,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 984,
+        "product_id": 459,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 985,
+        "product_id": 460,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 986,
+        "product_id": 461,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 987,
+        "product_id": 462,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 988,
+        "product_id": 463,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 989,
+        "product_id": 464,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 990,
+        "product_id": 465,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 991,
+        "product_id": 466,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 992,
+        "product_id": 467,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 993,
+        "product_id": 468,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 994,
+        "product_id": 469,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 995,
+        "product_id": 470,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 996,
+        "product_id": 471,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 997,
+        "product_id": 472,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 998,
+        "product_id": 473,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 999,
+        "product_id": 474,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1000,
+        "product_id": 475,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1001,
+        "product_id": 476,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1002,
+        "product_id": 477,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1003,
+        "product_id": 478,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1004,
+        "product_id": 479,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1005,
+        "product_id": 480,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1006,
+        "product_id": 481,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1007,
+        "product_id": 482,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1008,
+        "product_id": 483,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1009,
+        "product_id": 484,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1010,
+        "product_id": 485,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1011,
+        "product_id": 486,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1012,
+        "product_id": 487,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1013,
+        "product_id": 488,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1014,
+        "product_id": 489,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1015,
+        "product_id": 490,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1016,
+        "product_id": 491,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1017,
+        "product_id": 492,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1018,
+        "product_id": 493,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1019,
+        "product_id": 494,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1020,
+        "product_id": 495,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1021,
+        "product_id": 496,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1022,
+        "product_id": 497,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1023,
+        "product_id": 498,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1024,
+        "product_id": 499,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1025,
+        "product_id": 500,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1026,
+        "product_id": 501,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1027,
+        "product_id": 502,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1028,
+        "product_id": 503,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1029,
+        "product_id": 504,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1030,
+        "product_id": 505,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1031,
+        "product_id": 506,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1032,
+        "product_id": 507,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1033,
+        "product_id": 508,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1034,
+        "product_id": 509,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1035,
+        "product_id": 510,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1036,
+        "product_id": 511,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1037,
+        "product_id": 512,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1038,
+        "product_id": 513,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1039,
+        "product_id": 514,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1040,
+        "product_id": 515,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1041,
+        "product_id": 516,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1042,
+        "product_id": 517,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1043,
+        "product_id": 518,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1044,
+        "product_id": 519,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1045,
+        "product_id": 520,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1046,
+        "product_id": 521,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1047,
+        "product_id": 522,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1048,
+        "product_id": 523,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1049,
+        "product_id": 524,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    },
+    {
+        "tax_rate_id": 1050,
+        "product_id": 525,
+        "category_id": 4,
+        "tax_rate_pct": 28.0,
+        "effective_start_date": "2025-01-01",
+        "effective_end_date": "2025-12-31",
+        "tax_source": "SYNTHETIC_TEST_DATA"
+    }
+]

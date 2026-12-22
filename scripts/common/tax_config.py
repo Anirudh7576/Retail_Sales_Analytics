@@ -7,22 +7,24 @@ These rates are illustrative test values.
 They are NOT verified GST rates or legal tax classifications.
 """
 
-from transaction_config import (
-    TRANSACTION_END_DATE, 
+from scripts.common.transaction_config import(
+    TRANSACTION_END_DATE,
     MAX_DELIVERY_DAYS
 )
 
 from datetime import date,timedelta
 
+# Historical synthetic configuration
+HISTORICAL_TAX_START_DATE = date(2025,1,1)
+HISTORICAL_TAX_END_DATE = date(2025,12,31)
+
+
+# Current synthetic Tax configuration
 TAX_EFFECTIVE_START_DATE = date(2026, 1, 1)
 TAX_EFFECTIVE_END_DATE = (
     TRANSACTION_END_DATE
     + timedelta(days=MAX_DELIVERY_DAYS)
 )
-
-# Synthetic test rates by category ID.
-# Replace these with approved product tax classifications
-# and rates before using the data for real tax reporting.
 
 CATEGORY_TAX_RATE = {
     1: 5.00,

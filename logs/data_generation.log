@@ -576,3 +576,13 @@ ValueError: Missing case quantity for Face Wash
 2026-12-07 15:29:39 | INFO | fmcg_sales | Order validation successful. Records: 100
 2026-12-07 15:29:39 | INFO | fmcg_sales | Orders saved successfully: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152938_188627.csv
 2026-12-07 15:29:39 | INFO | fmcg_sales | Generated orders file: C:\Users\Anirudh Gogikar\Desktop\Github\Retail_Sales_Analytics\data\generated\transactions\orders\orders_20261207_152938_188627.csv
+2026-12-22 10:10:57 | INFO | fmcg_sales | Historical product tax configuration generation started.
+2026-12-22 10:10:57 | INFO | fmcg_sales | Existing tax records loaded: 525
+2026-12-22 10:10:57 | INFO | fmcg_sales | Loaded products: 525
+2026-12-22 10:10:57 | INFO | fmcg_sales | Product tax configuration validation successful.
+2026-12-22 10:10:57 | INFO | fmcg_sales | Existing configuration backed up: C:\Users\Anirudh Gogikar\Desktop\-2\Github\Retail_Sales_Analytics\data\config\product_tax_rates.json.bak
+2026-12-22 10:10:57 | INFO | fmcg_sales | Tax configuration saved: C:\Users\Anirudh Gogikar\Desktop\-2\Github\Retail_Sales_Analytics\data\config\product_tax_rates.json
+2026-12-22 10:10:57 | INFO | fmcg_sales | Existing records preserved: 525
+2026-12-22 10:10:57 | INFO | fmcg_sales | Historical records generated: 525
+2026-12-22 10:10:57 | INFO | fmcg_sales | Total tax records: 1050
+2026-12-22 10:10:57 | INFO | fmcg_sales | Historical product tax configuration completed successfully.
