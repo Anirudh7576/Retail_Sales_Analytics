@@ -2,13 +2,13 @@
 
 ABC Consumer Products India Pvt. Ltd. is a fictional FMCG company inspired by the operating model of large consumer goods organizations. The company manufactures and distributes consumer products across multiple regions in India through a network of distributors and retailers.
 
-The business manages multiple product categories, brands, SKUs, distributors, retailers, warehouses and sales channels. It generates business data from sales transactions, customer orders, inventory snapshots and shipment operations.
+The business manages multiple product categories, brands, uoms, distributors, retailers, warehouses and sales channels. It generates business data from sales transactions, customer orders, order items, invoices.
 
 To support business growth and data-driven decision-making, the company requires a modern cloud-based data engineering platform that can efficiently ingest, process, validate, transform and analyze data from multiple business domains.
 
 The proposed solution uses Python for synthetic data generation, Amazon S3 for data storage, Apache Airflow for workflow orchestration, Snowflake for cloud data warehousing and Power BI for business intelligence.
 
-The platform will initially focus on secondary sales analytics, distributor and retailer performance, inventory visibility, order fulfilment and shipment tracking.
+The platform will initially focus on secondary sales analytics, distributor and retailer performance, Demand Forecasting, Efficient distribution, order fulfilment.
 
 ## 2. Business Problems
 
@@ -26,13 +26,11 @@ e. **Limited distributor visibility:** Management cannot easily compare distribu
 
 f. **Limited retailer coverage analysis:** The company needs better visibility into retailer coverage, active outlets and distributor-retailer relationships.
 
-g. **Poor inventory visibility:** Stock discrepancies, low inventory levels and potential stock-outs make replenishment decisions difficult.
+g. **Limited order fulfilment visibility:** The business needs to identify pending orders, delayed shipments and fulfilment issues.
 
-h. **Limited order fulfilment visibility:** The business needs to identify pending orders, delayed shipments and fulfilment issues.
+h. **Historical data challenges:** Historical sales, inventory, order and shipment information is difficult to integrate and analyze consistently.
 
-i. **Historical data challenges:** Historical sales, inventory, order and shipment information is difficult to integrate and analyze consistently.
-
-j. **Inconsistent departmental reporting:** Sales, distribution and supply-chain teams may use different calculations and reporting definitions.
+i. **Inconsistent departmental reporting:** Sales, distribution and supply-chain teams may use different calculations and reporting definitions.
 
 ## 3. Business Objectives
 
@@ -104,6 +102,8 @@ The initial project will simulate data from the following business domains.
 | Sales Channels | General Trade, Modern Trade, Pharmacy, E-commerce and Institutional | JSON |
 | Distributor-Retailer Mapping | Distributor-to-retailer territory relationships | JSON |
 | Date Dimension | Calendar and financial date information | JSON |
+| Payments | | JSON |
+| Packing Types | | JSON |
 
 ### 5.2 Transactional Data
 

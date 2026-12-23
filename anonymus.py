@@ -2046,40 +2046,105 @@
 #             break
 
 # =======================================
-import json
-from pathlib import Path
+# import json
+# from pathlib import Path
 
-source_file = Path("data/config/product_tax_rates.json")
+# source_file = Path("data/config/product_tax_rates.json")
 
-output_file = Path(
-    "data/config/product_tax_rates/historical_2025.json"
-)
+# output_file = Path(
+#     "data/config/product_tax_rates/historical_2025.json"
+# )
 
-with source_file.open("r", encoding="utf-8") as file:
-    records = json.load(file)
+# with source_file.open("r", encoding="utf-8") as file:
+#     records = json.load(file)
 
-historical_records = [
-    record
-    for record in records
-    if record["effective_start_date"] == "2025-01-01"
-    and record["effective_end_date"] == "2025-12-31"
-]
+# historical_records = [
+#     record
+#     for record in records
+#     if record["effective_start_date"] == "2025-01-01"
+#     and record["effective_end_date"] == "2025-12-31"
+# ]
 
-if len(historical_records) != 525:
-    raise ValueError(
-        f"Expected 525 historical records, found {len(historical_records)}"
-    )
+# if len(historical_records) != 525:
+#     raise ValueError(
+#         f"Expected 525 historical records, found {len(historical_records)}"
+#     )
 
-if len({r["product_id"] for r in historical_records}) != 525:
-    raise ValueError("Duplicate product IDs found.")
+# if len({r["product_id"] for r in historical_records}) != 525:
+#     raise ValueError("Duplicate product IDs found.")
 
-output_file.parent.mkdir(parents=True, exist_ok=True)
+# output_file.parent.mkdir(parents=True, exist_ok=True)
 
-with output_file.open("w", encoding="utf-8") as file:
-    json.dump(historical_records, file, indent=4)
+# with output_file.open("w", encoding="utf-8") as file:
+#     json.dump(historical_records, file, indent=4)
 
-print("Historical configuration created successfully.")
-print(f"Records: {len(historical_records)}")
-print(f"Output: {output_file}")
+# print("Historical configuration created successfully.")
+# print(f"Records: {len(historical_records)}")
+# print(f"Output: {output_file}")
+# ========================================================
+# Upload file using API
+
+import requests
+
+url = 'http://.com/uploads/'
+
+file_path = "sales_data.csv"
+
+with open(file_path, "rb") as file:
+    files = {"file": (file_path, file, "text/csv")}
+
+response = requests.post(url,
+                         files = files
+                         timeout = 30)
+
+response.raise_for_status()
+
+status_code = response.status_code
+print(status_code)
+
+# ========================================================
+# Upload file using API
+
+# file_path = "sales_data.csv"
+
+try:
+        response = requests.get(url, timeout = 30)
+        response.raise_for_status()
+
+        with open(file_path, 'wb') as file:
+            file.write(response.content)
+
+        print("file loaded successfully")
+
+except requests.exceptions.RequestException:
+        print(f"Download failed:" {e})
+# ========================================================
+# Validate API response
+
+import requests
+
+url = ""
+
+try:
+
+      response = requests.get(url,
+                              timeout= 30)
+      response.raise_for_status()
+
+      data = response.json()
+
+      if not isinstance(data, dict):
+            raise ValueError()
+
+      if data.get("status") != "success":
+            raise ValueError()
+
+      
+# ========================================================
+# Build reusable API client
+
+
+
+
 
 
