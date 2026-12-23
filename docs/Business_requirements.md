@@ -102,8 +102,8 @@ The initial project will simulate data from the following business domains.
 | Sales Channels | General Trade, Modern Trade, Pharmacy, E-commerce and Institutional | JSON |
 | Distributor-Retailer Mapping | Distributor-to-retailer territory relationships | JSON |
 | Date Dimension | Calendar and financial date information | JSON |
-| Payments | | JSON |
-| Packing Types | | JSON |
+| uom | Unit of Measurement| JSON |
+| Packing Types | Products packing information | JSON |
 
 ### 5.2 Transactional Data
 
@@ -111,13 +111,15 @@ The initial project will simulate data from the following business domains.
 |---|---|---|
 | Sales | Secondary sales transactions from distributors to retailers | CSV |
 | Orders | Retailer orders placed with distributors | CSV |
-| Inventory | Product and warehouse inventory snapshots | Parquet |
-| Shipments | Shipment and order fulfilment details | JSON |
+| Order items | Order details with quantity and price | CSV |
+| Invoices | Generated invoice details for Order items | CSV |
+| Product Tax Rates| generates Tax rate per each product |CSV|
 
 ### 5.3 Data Generation and Storage
 
 - Python, Faker and Pandas will generate synthetic master and transactional datasets.
-- CSV, JSON and Parquet formats will represent different source-system extraction patterns.
+- CSV, JSON  formats will represent different source-system extraction patterns.
+- Airflow will Orchestrate, Shedule pipelines.
 - Amazon S3 will store generated files in organized landing, archive and rejected zones.
 - Snowflake will access source files through external stages and storage integrations.
 
@@ -148,12 +150,16 @@ Dimension tables:
 - DIM_WAREHOUSE
 - DIM_SALES_CHANNEL
 - DIM_DATE
+- DIM_DISTRIBUTOR_RETAILOR_MAPPING
+- DIM_PACKING_TYPE
+- DIM_UOM
 
 Fact tables:
 - FACT_SALES
 - FACT_ORDERS
-- FACT_INVENTORY
-- FACT_SHIPMENTS
+- FACT_INVOICES
+- FACT_ORDER_ITEMS
+- FACT_PRODUCT_TAX_RATES
 
 ### 6.2 Business Reports and Dashboards
 
@@ -171,34 +177,6 @@ f. **Shipment Performance Dashboard:** Shipment volumes, delivery delays and on-
 
 g. **Executive Dashboard:** Consolidated business KPIs covering sales, distribution, inventory and supply chain.
 
-### 6.3 Operational Outputs
 
-- Daily pipeline execution reports.
-- File ingestion and processing audit logs.
-- Data-quality validation reports.
-- Rejected-record reports.
-- Pipeline failure and retry logs.
-
-
-## 7. Project Data Volume
-
-The initial project will use medium-scale synthetic data to demonstrate scalable data engineering practices.
-
-| Dataset | Approximate Volume |
-|---|---:|
-| Categories | 4 |
-| Subcategories | 20 |
-| Brands | 20 |
-| Products | 300 |
-| Distributors | 100 |
-| Retailers | 20,000 |
-| Warehouses | 50 |
-| Geography records | 1,000 |
-| Sales transactions | 1,000,000 |
-| Orders | 200,000–300,000 |
-| Inventory snapshots | 500,000–1,000,000 |
-| Shipments | 150,000–250,000 |
-
----
 
 **Final Project Goal:** Build a production-style, synthetic India FMCG data engineering platform that integrates sales, distribution, inventory, order and shipment data into a centralized Snowflake analytical environment, enabling reliable and consistent business reporting through Power BI.
