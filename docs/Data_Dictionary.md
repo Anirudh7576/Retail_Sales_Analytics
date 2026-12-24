@@ -447,5 +447,5 @@ The following standards will be followed when creating Snowflake tables.
 | FACT_SALES | Fact | Secondary sales transactions |
 | FACT_ORDERS | Fact | Retailer orders |
 | FACT_INVENTORY | Fact | Inventory snapshots |
-| FACT_SHIPMENTS | Fact | Shipment and delivery transactions |
+| FACT_SHIPMENTS | Fact | Shipment and delivery transactions \
 
