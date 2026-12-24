@@ -1,27 +1,21 @@
-# Data Dictionary – India FMCG Sales & Supply Chain Analytics
+# Data Dictionary – India FMCG Sales and Analytics project
 
 ## 1. Overview
 
-This document defines the data structures, column names, Snowflake data types, descriptions and relationships for the India FMCG Sales & Supply Chain Analytics project.
+This document defines the data structures, column names, Snowflake data types, descriptions and relationships for the India FMCG Sales and Analytics project.
 
 The data model supports the following business areas:
 
 1. Sales Analytics
 2. Distributor Analytics
 3. Retailer Analytics
-4. Inventory Analytics
-5. Order Fulfilment
-6. Shipment Analytics
+4. Order Fulfilment
 
 The initial project follows a dimensional modelling approach using fact and dimension tables.
 
 **Business model:** Secondary sales – distributor to retailer.
 
 **Currency:** INR (Indian Rupee).
-
-**Date convention:** Indian financial year – April to March.
-
-**Important:** All records are synthetic and created for this project.
 
 ---
 
@@ -323,72 +317,6 @@ Stores retailer orders placed with distributors.
 - An order can contain multiple product lines.
 
 ## 3.3 FACT_INVENTORY
-
-Stores periodic product inventory snapshots by warehouse.
-
-**Grain:** One product/SKU in one warehouse on one snapshot date.
-
-| Column | Data Type | Description |
-|---|---|---|
-| inventory_key | NUMBER | Surrogate primary key |
-| inventory_snapshot_id | VARCHAR(50) | Unique inventory snapshot record ID |
-| snapshot_date_key | NUMBER(8,0) | FK referencing DIM_DATE |
-| product_key | NUMBER | FK referencing DIM_PRODUCT |
-| warehouse_key | NUMBER | FK referencing DIM_WAREHOUSE |
-| opening_stock_quantity | NUMBER(18,3) | Opening inventory quantity |
-| received_quantity | NUMBER(18,3) | Quantity received |
-| issued_quantity | NUMBER(18,3) | Quantity issued |
-| closing_stock_quantity | NUMBER(18,3) | Closing inventory quantity |
-| damaged_quantity | NUMBER(18,3) | Damaged inventory quantity |
-| reserved_quantity | NUMBER(18,3) | Reserved inventory quantity |
-| available_quantity | NUMBER(18,3) | Available inventory quantity |
-| unit_cost | NUMBER(12,2) | Inventory cost per unit in INR |
-| inventory_value | NUMBER(18,2) | Inventory value in INR |
-| source_system | VARCHAR(100) | Source system identifier |
-| created_at | TIMESTAMP_NTZ | Record ingestion timestamp |
-
-**Business rules:**
-
-- Inventory quantities must not be negative.
-- Closing stock should reconcile with opening stock, receipts, issues and other recorded adjustments.
-- Available quantity should not exceed closing stock.
-- Inventory value should reconcile with the agreed valuation method.
-
-## 3.4 FACT_SHIPMENTS
-
-Stores shipment details for retailer orders.
-
-**Grain:** One product/SKU in one shipment line.
-
-| Column | Data Type | Description |
-|---|---|---|
-| shipment_key | NUMBER | Surrogate primary key |
-| shipment_line_id | VARCHAR(50) | Unique shipment-line business ID |
-| shipment_id | VARCHAR(50) | Shipment business ID |
-| order_line_id | VARCHAR(50) | Reference to source order-line business ID |
-| shipment_date_key | NUMBER(8,0) | FK referencing DIM_DATE |
-| delivery_date_key | NUMBER(8,0) | Actual delivery date key |
-| product_key | NUMBER | FK referencing DIM_PRODUCT |
-| distributor_key | NUMBER | FK referencing DIM_DISTRIBUTOR |
-| retailer_key | NUMBER | FK referencing DIM_RETAILER |
-| warehouse_key | NUMBER | FK referencing DIM_WAREHOUSE |
-| shipped_quantity | NUMBER(18,3) | Quantity shipped |
-| delivered_quantity | NUMBER(18,3) | Quantity successfully delivered |
-| shipment_status | VARCHAR(30) | Created, Dispatched, In Transit, Delivered or Failed |
-| transporter_name | VARCHAR(150) | Transporter name |
-| tracking_number | VARCHAR(100) | Shipment tracking reference |
-| source_system | VARCHAR(100) | Source system identifier |
-| created_at | TIMESTAMP_NTZ | Record ingestion timestamp |
-
-**Business rules:**
-
-- Shipped quantity must be greater than zero.
-- Delivered quantity cannot exceed shipped quantity.
-- Shipment date cannot precede the associated order date.
-- Actual delivery date cannot precede shipment date.
-- Total shipped quantity against an order line must not exceed the outstanding order quantity, unless an explicitly approved business exception exists.
-
----
 
 # 4. Table Relationships
 
