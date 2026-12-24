@@ -46,17 +46,13 @@ d. Provide accurate sales performance analysis by product, brand, category, dist
 
 e. Improve distributor and retailer performance visibility.
 
-f. Enable better inventory monitoring and identify potential stock-out and excess-stock situations.
+f. Maintain historical business data to support trend analysis and comparisons.
 
-g. Improve order fulfilment and shipment tracking.
+g. Improve dashboard performance and provide consistent business metrics.
 
-h. Maintain historical business data to support trend analysis and comparisons.
+h. Reduce manual reporting effort through automated data pipelines and scheduled dashboard refreshes.
 
-i. Improve dashboard performance and provide consistent business metrics.
-
-j. Reduce manual reporting effort through automated data pipelines and scheduled dashboard refreshes.
-
-k. Build a scalable and maintainable architecture that can accommodate additional business domains and increasing data volumes.
+i. Build a scalable and maintainable architecture that can accommodate additional business domains and increasing data volumes.
 
 ## 4. Stakeholders
 
@@ -179,4 +175,8 @@ g. **Executive Dashboard:** Consolidated business KPIs covering sales, distribut
 
 
 
+
+
+
+ 
 **Final Project Goal:** Build a production-style, synthetic India FMCG data engineering platform that integrates sales, distribution, inventory, order and shipment data into a centralized Snowflake analytical environment, enabling reliable and consistent business reporting through Power BI.
