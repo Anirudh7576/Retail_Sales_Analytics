@@ -89,7 +89,7 @@ The initial project will simulate data from the following business domains.
 | Categories | FMCG product categories | JSON |
 | Subcategories | Product subcategories | JSON |
 | Brands | Product brand information | JSON |
-| Products | SKU and product details | JSON |
+| Products | Product details | JSON |
 | Units of Measurement | Product measurement and packaging units | JSON |
 | Geography | Country, state, district and city information | JSON |
 | Distributors | Distributor master information | JSON |
@@ -109,7 +109,7 @@ The initial project will simulate data from the following business domains.
 | Orders | Retailer orders placed with distributors | CSV |
 | Order items | Order details with quantity and price | CSV |
 | Invoices | Generated invoice details for Order items | CSV |
-| Product Tax Rates| generates Tax rate per each product |CSV|
+| Product Tax Rates| Generates Tax rate per each product |CSV|
 
 ### 5.3 Data Generation and Storage
 
@@ -134,7 +134,6 @@ The initial project will simulate data from the following business domains.
 - Data-quality exceptions and rejected records.
 
 **GOLD Schema**
-
 Dimension tables:
 - DIM_PRODUCT
 - DIM_BRAND
@@ -165,13 +164,9 @@ b. **Distributor Performance Dashboard:** Distributor-level sales, regional perf
 
 c. **Retailer Analytics Dashboard:** Retailer-level purchases, sales contribution and channel performance.
 
-d. **Inventory Dashboard:** Stock availability, inventory value, stock-outs and inventory ageing where supporting data is available.
+d. **Order Fulfilment Dashboard:** Total orders, pending orders, fulfilled quantities and fulfilment rates.
 
-e. **Order Fulfilment Dashboard:** Total orders, pending orders, fulfilled quantities and fulfilment rates.
-
-f. **Shipment Performance Dashboard:** Shipment volumes, delivery delays and on-time delivery performance.
-
-g. **Executive Dashboard:** Consolidated business KPIs covering sales, distribution, inventory and supply chain.
+e. **Executive Dashboard:** Consolidated business KPIs covering sales, distribution, inventory and supply chain.
 
 
 

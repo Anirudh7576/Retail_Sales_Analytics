@@ -40,26 +40,24 @@ c. **Better sales visibility:** Analyse sales performance by product, brand, cat
 
 d. **Improved distribution effectiveness:** Identify high-performing distributors, retailer coverage gaps and regional sales opportunities.
 
-e. **Better inventory management:** Monitor stock availability, inventory ageing and potential stock-out situations.
+e. **Improved order fulfilment:** Track pending orders, shipment quantities, fulfilment rates and delivery delays.
 
-f. **Improved order fulfilment:** Track pending orders, shipment quantities, fulfilment rates and delivery delays.
+f. **Reduced operational effort:** Automate repetitive data ingestion, validation, transformation and reporting activities.
 
-g. **Reduced operational effort:** Automate repetitive data ingestion, validation, transformation and reporting activities.
+g. **Consistent business reporting:** Provide standardized metrics across sales, distribution and supply-chain functions.
 
-h. **Consistent business reporting:** Provide standardized metrics across sales, distribution and supply-chain functions.
+h. **Historical trend analysis:** Maintain historical sales, inventory, order and shipment data for business comparisons and forecasting.
 
-i. **Historical trend analysis:** Maintain historical sales, inventory, order and shipment data for business comparisons and forecasting.
+i. **Scalable data processing:** Support increasing data volumes and additional source systems through a modular ELT architecture.
 
-j. **Scalable data processing:** Support increasing data volumes and additional source systems through a modular ELT architecture.
-
-k. **Improved business confidence:** Provide traceability, reconciliation and data-quality monitoring for analytical outputs.
+j. **Improved business confidence:** Provide traceability, reconciliation and data-quality monitoring for analytical outputs.
 
 ## 3. Technical Mapping
 
 | Business Requirement / Problem | Technology Used | Why |
 |---|---|---|
 | Synthetic master and transaction data generation | Python, Faker, Pandas | Generate realistic FMCG master and transactional datasets with controlled volumes and relationships. |
-| Multiple source file formats | Python, Pandas, PyArrow | Generate and process CSV, JSON and Parquet files. |
+| Multiple source file formats | Python, Pandas | Generate and process CSV, JSON files. |
 | Historical source-file storage | Amazon S3 | Retain original files for auditing, recovery and reprocessing. |
 | Data ingestion from S3 | Snowflake External Stages, Storage Integration | Securely access files stored in Amazon S3 without embedding AWS access keys in pipeline code. |
 | Workflow automation | Apache Airflow | Schedule, orchestrate, monitor and retry data engineering workflows. |
@@ -77,13 +75,12 @@ k. **Improved business confidence:** Provide traceability, reconciliation and da
 
 ## 4. Business Analytics Scope
 
-The platform will initially support four major analytical areas.
+The platform will initially support three major analytical areas.
 
 | Analytics Area | Key Business Questions | Example KPIs |
 |---|---|---|
 | Sales Analytics | Which products, brands, distributors and regions generate the highest sales? | Net Sales, Gross Sales, Sales Quantity, Average Selling Price, Sales Growth |
 | Distribution Analytics | Which distributors perform best, and how effectively are retailers covered? | Distributor Sales, Active Retailers, Retailer Coverage, Sales per Distributor |
-| Inventory Analytics | Which products have low stock or excess inventory? | Stock on Hand, Inventory Value, Days of Inventory, Stock-out Rate |
 | Supply Chain Analytics | How efficiently are orders fulfilled and shipments delivered? | Order Fulfilment Rate, Pending Orders, On-time Delivery Rate, Average Delivery Time |
 
 ## 5. Project Scope and Assumptions
@@ -92,8 +89,7 @@ The platform will initially support four major analytical areas.
 2. The initial sales model represents secondary sales: distributor-to-retailer transactions.
 3. Distributor, retailer, product, geography and warehouse information are maintained as master data.
 4. The initial ingestion approach uses batch processing from Amazon S3 orchestrated by Apache Airflow.
-5. CSV is used for sales and order transactions, JSON for master data and shipment events, and Parquet for inventory snapshots.
+5. CSV is used for sales and order transactions, JSON for master data and shipment events.
 6. Snowflake follows a RAW → SILVER → GOLD architecture.
-7. Payment analytics, primary sales, returns, promotions and procurement can be introduced in subsequent releases.
-8. All business metrics and KPIs will be calculated using documented business definitions and validated data.
+7. All business metrics and KPIs will be calculated using documented business definitions and validated data.
 
