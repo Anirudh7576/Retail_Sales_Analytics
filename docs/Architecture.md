@@ -1,8 +1,8 @@
 1. Source systems - Synthetic data generation
                     Master data (JSON):
-                    Products, Brands, Categories, Customers,Date Dimension,Subcategories, Geography, Distributors, Retailers, Warehouses, UOM, Sales Channels, Distributor Retailer mappings
-                    Transactional data (Multiple formats):
-                    Sales (CSV), Orders (CSV), Inventory (Parquet), Shipments (JSON)
+                    Products, Brands, Categories, Customers,Date Dimension,Subcategories, Geography, Distributors, Retailers, Warehouses, UOM, Sales Channels, Distributor Retailer mappings, Product tax rate
+                    Transactional data (CSV):
+                    Sales, Orders, order items, invoices
                             |
                             |
                             V
@@ -36,4 +36,4 @@
                             V      
 
 5. Power BI - Business Intelligence
-      purpose: Sales, Distribution, Inventory, Supply Chain dashboards
+      purpose: Sales, Distribution, Supply Chain dashboards

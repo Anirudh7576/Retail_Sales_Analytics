@@ -1,6 +1,6 @@
 ## 1. Business Cases
 
-The project simulates an FMCG company's sales and supply-chain operations across India. It focuses on secondary sales, distributor and retailer relationships, order fulfilment, inventory management and shipment tracking.
+The project simulates an FMCG company's sales and supply-chain operations across India. It focuses on secondary sales, distributor and retailer relationships and order fulfilment.
 
 | Business Case | Business Impact | ELT Solution |
 |---|---|---|
