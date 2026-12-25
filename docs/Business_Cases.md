@@ -18,15 +18,13 @@ The project simulates an FMCG company's sales and supply-chain operations across
 | Missing order dates | Incorrect order ageing and fulfilment analysis | Reject or quarantine records with missing mandatory order dates. |
 | Orders not fulfilled on time | Poor retailer service levels and potential lost sales | Compare order dates with shipment and delivery dates to calculate order fulfilment performance. |
 | Shipment quantity exceeds ordered quantity | Incorrect fulfilment reporting and inventory discrepancies | Validate shipped quantities against outstanding order quantities and flag exceptions. |
-| Inventory below zero | Incorrect stock availability and replenishment decisions | Apply inventory validation rules and investigate invalid stock balances or movements. |
-| Inventory stock discrepancies | Unreliable inventory visibility and stock valuation | Reconcile opening stock, receipts, issues and closing stock using inventory movement records. |
-| Product expiry and shelf-life risks | Product wastage and potential financial losses | Track product shelf-life information and identify inventory approaching expiry where batch-level data is available. |
 | Duplicate distributor or retailer records | Incorrect customer and distribution analytics | Deduplicate master records using business identifiers and apply controlled master-data updates. |
 | Data received in different formats | Inconsistent data processing across source systems | Ingest CSV, JSON and Parquet files into Snowflake RAW and standardize schemas in SILVER. |
 | Data arrives from multiple source systems | Inconsistent reporting across business functions | Integrate sales, orders, inventory and shipment data using common business keys and conformed dimensions. |
 | Historical master-data changes | Incorrect historical sales attribution | Maintain effective-dated master records and use Slowly Changing Dimensions (SCD Type 2) where historical analysis requires them. |
 | Manual report preparation | High operational effort and delayed reporting | Automate ingestion, transformation and data-quality workflows using Airflow and Snowflake. |
 | Pipeline failures or incomplete loads | Missing or duplicated data in business reports | Implement retries, idempotent processing, file-level audit tracking and pipeline failure notifications. |
+
 
 ## 2. Business Benefits
 
