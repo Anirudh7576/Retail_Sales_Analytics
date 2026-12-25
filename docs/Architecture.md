@@ -27,11 +27,15 @@
                             V
 
 4. Snowflake Data Warehouse
+
+
                      RAW
        Original source data and ingestion metadata
 
+
                      SILVER
        Cleaning, Standardization, Deduplication,Data quality
+       
 
                      GOLD
        Business dimensions, Fact tables, Aggregations, KPIs
